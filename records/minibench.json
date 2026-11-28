@@ -12,7 +12,7 @@
     },
     "pairs": 0
   },
-  "evaluated_utc": "2026-11-28T08:29:06.196622+00:00",
+  "evaluated_utc": "2026-11-28T16:13:44.617303+00:00",
   "fixed_review": null,
   "protocol_sha256": "7c66f59eb9ad2634ed93322a6d2f4fa9d9817b253d4289fe388989430550730c",
   "rounds": {
@@ -21,13 +21,13 @@
       "coverage": {
         "all_formats_own_post_registration": 0,
         "all_formats_post_registration": 0,
-        "all_resolved_solo": 6,
+        "all_resolved_solo": 56,
         "binary_post_registration": 0,
         "eligible_pairs": 0,
         "non_solo_resolved_posts": 0
       },
       "exclusions": {
-        "opened_before_registration": 6
+        "opened_before_registration": 56
       },
       "project": 33169,
       "slug": "minibench",
