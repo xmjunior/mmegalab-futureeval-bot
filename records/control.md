@@ -1,10 +1,10 @@
 # Control de competiciones de megalab-mario-bot
 
-Observación UTC: 2026-11-28T20:18:47.619328+00:00. [Ejecución 46185692010](https://github.com/xmjunior/mmegalab-futureeval-bot/actions/runs/46185692010) por `workflow_dispatch`. [Código del control](https://github.com/xmjunior/mmegalab-futureeval-bot/commit/9e3cecf3189ffcc70e3b3f9b6db1137b4a09ac6f).
+Observación UTC: 2026-11-29T00:41:59.186208+00:00. [Ejecución 46207606944](https://github.com/xmjunior/mmegalab-futureeval-bot/actions/runs/46207606944) por `schedule`. [Código del control](https://github.com/xmjunior/mmegalab-futureeval-bot/commit/9e3cecf3189ffcc70e3b3f9b6db1137b4a09ac6f).
 
 | Torneo | Participación en la API | Pronósticos aceptados | Oportunidades desde el alta | Puesto | Peer Score | Comentarios privados vinculados |
 |---|---|---:|---:|---:|---:|---:|
-| FutureEval 33121 | Sí | 15 | 18 | — | — | 4 |
+| FutureEval 33121 | Sí | 16 | 19 | — | — | 5 |
 | MiniBench 33169 | No | 0 | 0 | — | — | 0 |
 | MarketPulse 33131 | No | 0 | 0 | — | — | 0 |
 
