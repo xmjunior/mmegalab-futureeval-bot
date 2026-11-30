@@ -1,0 +1,1037 @@
+{
+  "observed_at": "2026-11-30T20:19:09.609238+00:00",
+  "account": {
+    "id": 313890,
+    "username": "megalab-mario-bot",
+    "is_bot": true,
+    "is_primary_bot": true,
+    "date_joined": "2026-11-24T12:35:27.315240Z"
+  },
+  "projects": {
+    "FutureEval": {
+      "own_filter_post_ids": [
+        46633,
+        46635,
+        46636,
+        46637,
+        46638,
+        46639,
+        46752,
+        46753,
+        46754,
+        46755,
+        46756,
+        46757,
+        46758,
+        46759,
+        46760,
+        46761,
+        46762,
+        46763,
+        46764,
+        46765
+      ],
+      "own_filter_post_total": 24,
+      "mismatching_post_ids": [],
+      "question_history_missing_count": 0,
+      "own_history_without_post": {},
+      "project": 33121,
+      "slug": "fall-futureeval-2026",
+      "canonical_slug": "fall-futureeval-2026",
+      "api_has_participated": true,
+      "dates": {
+        "start_date": "2026-09-28T00:00:00Z",
+        "close_date": "2027-03-05T00:00:00Z",
+        "forecasting_end_date": "2027-01-06T00:00:00Z"
+      },
+      "states": {
+        "closed": 146,
+        "resolved": 56
+      },
+      "questions": 202,
+      "forecasted_questions": 24,
+      "forecast_events": 24,
+      "duplicate_questions": [],
+      "opportunities_overlapping_account_lifetime": 27,
+      "unanswered_current": 0,
+      "current_windows": [],
+      "next_visible_open": [],
+      "submitted": [
+        {
+          "id": 47030,
+          "post": 46773,
+          "state": "closed",
+          "opens": "2026-11-30T15:00:00+00:00",
+          "closes": "2026-11-30T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T15:32:24.127665+00:00"
+          ]
+        },
+        {
+          "id": 47029,
+          "post": 46772,
+          "state": "closed",
+          "opens": "2026-11-30T15:00:00+00:00",
+          "closes": "2026-11-30T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T15:31:01.256063+00:00"
+          ]
+        },
+        {
+          "id": 47028,
+          "post": 46771,
+          "state": "closed",
+          "opens": "2026-11-29T15:00:00+00:00",
+          "closes": "2026-11-29T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T15:45:53.603740+00:00"
+          ]
+        },
+        {
+          "id": 47027,
+          "post": 46770,
+          "state": "closed",
+          "opens": "2026-11-28T15:00:00+00:00",
+          "closes": "2026-11-28T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-28T15:16:07.813147+00:00"
+          ]
+        },
+        {
+          "id": 47022,
+          "post": 46765,
+          "state": "closed",
+          "opens": "2026-11-30T09:00:00+00:00",
+          "closes": "2026-11-30T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T09:31:50.988519+00:00"
+          ]
+        },
+        {
+          "id": 47021,
+          "post": 46764,
+          "state": "closed",
+          "opens": "2026-11-30T03:00:00+00:00",
+          "closes": "2026-11-30T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T03:36:39.232433+00:00"
+          ]
+        },
+        {
+          "id": 47020,
+          "post": 46763,
+          "state": "closed",
+          "opens": "2026-11-29T18:00:00+00:00",
+          "closes": "2026-11-29T21:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T18:21:31.546453+00:00"
+          ]
+        },
+        {
+          "id": 47019,
+          "post": 46762,
+          "state": "closed",
+          "opens": "2026-11-29T06:00:00+00:00",
+          "closes": "2026-11-29T09:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T06:29:23.593256+00:00"
+          ]
+        },
+        {
+          "id": 47018,
+          "post": 46761,
+          "state": "closed",
+          "opens": "2026-11-29T03:00:00+00:00",
+          "closes": "2026-11-29T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T03:06:00.307996+00:00"
+          ]
+        },
+        {
+          "id": 47017,
+          "post": 46760,
+          "state": "closed",
+          "opens": "2026-11-29T00:00:00+00:00",
+          "closes": "2026-11-29T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T00:34:27.779254+00:00"
+          ]
+        },
+        {
+          "id": 47016,
+          "post": 46759,
+          "state": "closed",
+          "opens": "2026-11-28T12:00:00+00:00",
+          "closes": "2026-11-28T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-28T12:08:58.385634+00:00"
+          ]
+        },
+        {
+          "id": 47015,
+          "post": 46758,
+          "state": "closed",
+          "opens": "2026-11-27T12:00:00+00:00",
+          "closes": "2026-11-27T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-27T12:12:47.123937+00:00"
+          ]
+        },
+        {
+          "id": 47014,
+          "post": 46757,
+          "state": "closed",
+          "opens": "2026-11-27T09:00:00+00:00",
+          "closes": "2026-11-27T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-27T09:41:42.278525+00:00"
+          ]
+        },
+        {
+          "id": 47013,
+          "post": 46756,
+          "state": "closed",
+          "opens": "2026-11-27T00:00:00+00:00",
+          "closes": "2026-11-27T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-27T00:22:25.628148+00:00"
+          ]
+        },
+        {
+          "id": 47012,
+          "post": 46755,
+          "state": "closed",
+          "opens": "2026-11-26T15:00:00+00:00",
+          "closes": "2026-11-26T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-26T15:06:51.052677+00:00"
+          ]
+        },
+        {
+          "id": 47011,
+          "post": 46754,
+          "state": "closed",
+          "opens": "2026-11-26T12:00:00+00:00",
+          "closes": "2026-11-26T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-26T13:25:30.507058+00:00"
+          ]
+        },
+        {
+          "id": 47010,
+          "post": 46753,
+          "state": "closed",
+          "opens": "2026-11-26T03:00:00+00:00",
+          "closes": "2026-11-26T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-26T03:14:40.813928+00:00"
+          ]
+        },
+        {
+          "id": 47009,
+          "post": 46752,
+          "state": "closed",
+          "opens": "2026-11-25T21:00:00+00:00",
+          "closes": "2026-11-26T00:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T22:08:50.608405+00:00"
+          ]
+        },
+        {
+          "id": 46899,
+          "post": 46639,
+          "state": "closed",
+          "opens": "2026-11-25T09:00:00+00:00",
+          "closes": "2026-11-25T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T09:05:42.227492+00:00"
+          ]
+        },
+        {
+          "id": 46898,
+          "post": 46638,
+          "state": "closed",
+          "opens": "2026-11-25T06:00:00+00:00",
+          "closes": "2026-11-25T09:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T06:32:57.173364+00:00"
+          ]
+        },
+        {
+          "id": 46897,
+          "post": 46637,
+          "state": "closed",
+          "opens": "2026-11-25T03:00:00+00:00",
+          "closes": "2026-11-25T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T03:05:31.293305+00:00"
+          ]
+        },
+        {
+          "id": 46896,
+          "post": 46636,
+          "state": "closed",
+          "opens": "2026-11-25T00:00:00+00:00",
+          "closes": "2026-11-25T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T00:34:02.628066+00:00"
+          ]
+        },
+        {
+          "id": 46895,
+          "post": 46635,
+          "state": "closed",
+          "opens": "2026-11-24T21:00:00+00:00",
+          "closes": "2026-11-25T00:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-24T23:11:00.832892+00:00"
+          ]
+        },
+        {
+          "id": 46893,
+          "post": 46633,
+          "state": "closed",
+          "opens": "2026-11-24T15:00:00+00:00",
+          "closes": "2026-11-24T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-24T17:45:55.946887+00:00"
+          ]
+        }
+      ],
+      "comments": [
+        {
+          "id": 1364042,
+          "created_at": "2026-11-25T22:08:50.643406+00:00",
+          "post": 46752,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1364515,
+          "created_at": "2026-11-26T03:14:40.840451+00:00",
+          "post": 46753,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1365446,
+          "created_at": "2026-11-26T13:25:30.554716+00:00",
+          "post": 46754,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1365653,
+          "created_at": "2026-11-26T15:06:51.074070+00:00",
+          "post": 46755,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1367979,
+          "created_at": "2026-11-27T00:22:25.650246+00:00",
+          "post": 46756,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1368936,
+          "created_at": "2026-11-27T09:41:42.301099+00:00",
+          "post": 46757,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1369301,
+          "created_at": "2026-11-27T12:12:47.149680+00:00",
+          "post": 46758,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1370344,
+          "created_at": "2026-11-28T12:08:58.516523+00:00",
+          "post": 46759,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1373077,
+          "created_at": "2026-11-29T00:34:27.834886+00:00",
+          "post": 46760,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1373489,
+          "created_at": "2026-11-29T03:06:00.338244+00:00",
+          "post": 46761,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1374459,
+          "created_at": "2026-11-29T06:29:23.637548+00:00",
+          "post": 46762,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1360290,
+          "created_at": "2026-11-24T23:11:00.864506+00:00",
+          "post": 46635,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1375961,
+          "created_at": "2026-11-29T18:21:31.569398+00:00",
+          "post": 46763,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1377270,
+          "created_at": "2026-11-30T03:36:39.261186+00:00",
+          "post": 46764,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1378211,
+          "created_at": "2026-11-30T09:31:51.056721+00:00",
+          "post": 46765,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1361948,
+          "created_at": "2026-11-25T06:32:57.199835+00:00",
+          "post": 46638,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1362291,
+          "created_at": "2026-11-25T09:05:42.251717+00:00",
+          "post": 46639,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1361015,
+          "created_at": "2026-11-25T03:05:31.319324+00:00",
+          "post": 46637,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1360707,
+          "created_at": "2026-11-25T00:34:02.653939+00:00",
+          "post": 46636,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1371157,
+          "created_at": "2026-11-28T15:16:07.870707+00:00",
+          "post": 46770,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1375384,
+          "created_at": "2026-11-29T15:45:53.649344+00:00",
+          "post": 46771,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1379598,
+          "created_at": "2026-11-30T15:31:01.282658+00:00",
+          "post": 46772,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1379607,
+          "created_at": "2026-11-30T15:32:24.182615+00:00",
+          "post": 46773,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1358345,
+          "created_at": "2026-11-24T17:46:00.631149+00:00",
+          "post": 46633,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        }
+      ],
+      "leaderboards": [
+        {
+          "leaderboard": 991,
+          "score_type": "spot_peer_tournament",
+          "ranked_entries": 688,
+          "coverage_max": 55,
+          "self_entry_key": null,
+          "matched_entries_by_own_user_id": 0,
+          "officially_finalized": false,
+          "own_entry": null
+        }
+      ]
+    },
+    "MiniBench": {
+      "own_filter_post_ids": [
+        46832,
+        46833,
+        46834,
+        46835,
+        46836,
+        46837,
+        46838,
+        46839,
+        46840,
+        46841,
+        46842,
+        46843,
+        46844,
+        46845
+      ],
+      "own_filter_post_total": 14,
+      "mismatching_post_ids": [],
+      "question_history_missing_count": 0,
+      "own_history_without_post": {},
+      "project": 33204,
+      "slug": "minibench",
+      "canonical_slug": "minibench",
+      "api_has_participated": true,
+      "dates": {
+        "start_date": "2026-11-30T17:45:00Z",
+        "close_date": "2026-12-18T17:45:00Z",
+        "forecasting_end_date": "2026-12-02T13:08:08Z"
+      },
+      "states": {
+        "open": 14
+      },
+      "questions": 14,
+      "forecasted_questions": 14,
+      "forecast_events": 14,
+      "duplicate_questions": [],
+      "opportunities_overlapping_account_lifetime": 14,
+      "unanswered_current": 0,
+      "current_windows": [
+        {
+          "id": 47103,
+          "opens": "2026-11-30T20:03:20+00:00",
+          "closes": "2026-11-30T23:03:20+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47102,
+          "opens": "2026-11-30T19:35:32+00:00",
+          "closes": "2026-11-30T22:35:32+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47101,
+          "opens": "2026-11-30T19:34:10+00:00",
+          "closes": "2026-11-30T22:34:10+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47100,
+          "opens": "2026-11-30T19:26:40+00:00",
+          "closes": "2026-11-30T22:26:40+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47099,
+          "opens": "2026-11-30T19:06:36+00:00",
+          "closes": "2026-11-30T22:06:36+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47098,
+          "opens": "2026-11-30T18:52:34+00:00",
+          "closes": "2026-11-30T21:52:34+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47097,
+          "opens": "2026-11-30T18:50:05+00:00",
+          "closes": "2026-11-30T21:50:05+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47096,
+          "opens": "2026-11-30T18:37:45+00:00",
+          "closes": "2026-11-30T21:37:45+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47095,
+          "opens": "2026-11-30T18:29:08+00:00",
+          "closes": "2026-11-30T21:29:08+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47094,
+          "opens": "2026-11-30T18:23:01+00:00",
+          "closes": "2026-11-30T21:23:01+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47093,
+          "opens": "2026-11-30T18:19:42+00:00",
+          "closes": "2026-11-30T21:19:42+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47092,
+          "opens": "2026-11-30T18:03:25+00:00",
+          "closes": "2026-11-30T21:03:25+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47091,
+          "opens": "2026-11-30T17:48:53+00:00",
+          "closes": "2026-11-30T20:48:53+00:00",
+          "own_count": 1
+        },
+        {
+          "id": 47090,
+          "opens": "2026-11-30T17:48:26+00:00",
+          "closes": "2026-11-30T20:48:26+00:00",
+          "own_count": 1
+        }
+      ],
+      "next_visible_open": [],
+      "submitted": [
+        {
+          "id": 47103,
+          "post": 46845,
+          "state": "open",
+          "opens": "2026-11-30T20:03:20+00:00",
+          "closes": "2026-11-30T23:03:20+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T20:23:02.853993+00:00"
+          ]
+        },
+        {
+          "id": 47102,
+          "post": 46844,
+          "state": "open",
+          "opens": "2026-11-30T19:35:32+00:00",
+          "closes": "2026-11-30T22:35:32+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T19:58:49.215149+00:00"
+          ]
+        },
+        {
+          "id": 47101,
+          "post": 46843,
+          "state": "open",
+          "opens": "2026-11-30T19:34:10+00:00",
+          "closes": "2026-11-30T22:34:10+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T19:56:57.444531+00:00"
+          ]
+        },
+        {
+          "id": 47100,
+          "post": 46842,
+          "state": "open",
+          "opens": "2026-11-30T19:26:40+00:00",
+          "closes": "2026-11-30T22:26:40+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T19:51:53.589598+00:00"
+          ]
+        },
+        {
+          "id": 47099,
+          "post": 46841,
+          "state": "open",
+          "opens": "2026-11-30T19:06:36+00:00",
+          "closes": "2026-11-30T22:06:36+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T19:48:59.486734+00:00"
+          ]
+        },
+        {
+          "id": 47098,
+          "post": 46840,
+          "state": "open",
+          "opens": "2026-11-30T18:52:34+00:00",
+          "closes": "2026-11-30T21:52:34+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T19:45:12.314810+00:00"
+          ]
+        },
+        {
+          "id": 47097,
+          "post": 46839,
+          "state": "open",
+          "opens": "2026-11-30T18:50:05+00:00",
+          "closes": "2026-11-30T21:50:05+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T19:40:47.399265+00:00"
+          ]
+        },
+        {
+          "id": 47096,
+          "post": 46838,
+          "state": "open",
+          "opens": "2026-11-30T18:37:45+00:00",
+          "closes": "2026-11-30T21:37:45+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T19:06:42.373184+00:00"
+          ]
+        },
+        {
+          "id": 47095,
+          "post": 46837,
+          "state": "open",
+          "opens": "2026-11-30T18:29:08+00:00",
+          "closes": "2026-11-30T21:29:08+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T19:05:17.304729+00:00"
+          ]
+        },
+        {
+          "id": 47094,
+          "post": 46836,
+          "state": "open",
+          "opens": "2026-11-30T18:23:01+00:00",
+          "closes": "2026-11-30T21:23:01+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T18:56:56.035717+00:00"
+          ]
+        },
+        {
+          "id": 47093,
+          "post": 46835,
+          "state": "open",
+          "opens": "2026-11-30T18:19:42+00:00",
+          "closes": "2026-11-30T21:19:42+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T18:54:25.323039+00:00"
+          ]
+        },
+        {
+          "id": 47092,
+          "post": 46834,
+          "state": "open",
+          "opens": "2026-11-30T18:03:25+00:00",
+          "closes": "2026-11-30T21:03:25+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T18:51:21.876863+00:00"
+          ]
+        },
+        {
+          "id": 47091,
+          "post": 46833,
+          "state": "open",
+          "opens": "2026-11-30T17:48:53+00:00",
+          "closes": "2026-11-30T20:48:53+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T18:01:17.890765+00:00"
+          ]
+        },
+        {
+          "id": 47090,
+          "post": 46832,
+          "state": "open",
+          "opens": "2026-11-30T17:48:26+00:00",
+          "closes": "2026-11-30T20:48:26+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T18:00:32.650915+00:00"
+          ]
+        }
+      ],
+      "comments": [
+        {
+          "id": 1380777,
+          "created_at": "2026-11-30T18:00:32.675320+00:00",
+          "post": 46832,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1380812,
+          "created_at": "2026-11-30T18:01:17.943256+00:00",
+          "post": 46833,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1383429,
+          "created_at": "2026-11-30T18:51:21.900299+00:00",
+          "post": 46834,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1383575,
+          "created_at": "2026-11-30T18:54:25.345942+00:00",
+          "post": 46835,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1383674,
+          "created_at": "2026-11-30T18:56:56.061045+00:00",
+          "post": 46836,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1384110,
+          "created_at": "2026-11-30T19:05:17.331129+00:00",
+          "post": 46837,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1384194,
+          "created_at": "2026-11-30T19:06:42.396512+00:00",
+          "post": 46838,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1386725,
+          "created_at": "2026-11-30T19:40:47.433822+00:00",
+          "post": 46839,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1386995,
+          "created_at": "2026-11-30T19:45:12.368522+00:00",
+          "post": 46840,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1387211,
+          "created_at": "2026-11-30T19:48:59.517842+00:00",
+          "post": 46841,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1387352,
+          "created_at": "2026-11-30T19:51:53.629990+00:00",
+          "post": 46842,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1387502,
+          "created_at": "2026-11-30T19:56:57.473272+00:00",
+          "post": 46843,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1387542,
+          "created_at": "2026-11-30T19:58:49.241296+00:00",
+          "post": 46844,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1389093,
+          "created_at": "2026-11-30T20:23:02.878413+00:00",
+          "post": 46845,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        }
+      ],
+      "leaderboards": [
+        {
+          "leaderboard": 1083,
+          "score_type": "spot_peer_tournament",
+          "ranked_entries": 0,
+          "coverage_max": 0,
+          "self_entry_key": null,
+          "matched_entries_by_own_user_id": 0,
+          "officially_finalized": false,
+          "own_entry": null
+        }
+      ]
+    },
+    "MarketPulse": {
+      "own_filter_post_ids": [],
+      "own_filter_post_total": 0,
+      "mismatching_post_ids": [],
+      "question_history_missing_count": 0,
+      "own_history_without_post": {},
+      "project": 33131,
+      "slug": "market-pulse-26q4",
+      "canonical_slug": "market-pulse-26q4",
+      "api_has_participated": false,
+      "dates": {
+        "start_date": "2026-10-07T17:00:00Z",
+        "close_date": "2027-01-06T18:00:00Z",
+        "forecasting_end_date": "2026-12-31T00:00:00Z"
+      },
+      "states": {
+        "resolved": 45,
+        "closed": 8,
+        "open": 8,
+        "upcoming": 8
+      },
+      "questions": 69,
+      "forecasted_questions": 0,
+      "forecast_events": 0,
+      "duplicate_questions": [],
+      "opportunities_overlapping_account_lifetime": 8,
+      "unanswered_current": 8,
+      "current_windows": [
+        {
+          "id": 46246,
+          "opens": "2026-11-30T17:00:00+00:00",
+          "closes": "2026-12-07T04:00:00+00:00",
+          "own_count": 0
+        },
+        {
+          "id": 46240,
+          "opens": "2026-11-30T17:00:00+00:00",
+          "closes": "2026-12-07T04:00:00+00:00",
+          "own_count": 0
+        },
+        {
+          "id": 46234,
+          "opens": "2026-11-30T17:00:00+00:00",
+          "closes": "2026-12-07T04:00:00+00:00",
+          "own_count": 0
+        },
+        {
+          "id": 46228,
+          "opens": "2026-11-30T17:00:00+00:00",
+          "closes": "2026-12-07T04:00:00+00:00",
+          "own_count": 0
+        },
+        {
+          "id": 46222,
+          "opens": "2026-11-30T17:00:00+00:00",
+          "closes": "2026-12-07T04:00:00+00:00",
+          "own_count": 0
+        },
+        {
+          "id": 47055,
+          "opens": "2026-11-30T16:00:00+00:00",
+          "closes": "2026-12-07T04:00:00+00:00",
+          "own_count": 0
+        },
+        {
+          "id": 46210,
+          "opens": "2026-11-30T17:00:00+00:00",
+          "closes": "2026-12-07T04:00:00+00:00",
+          "own_count": 0
+        },
+        {
+          "id": 46204,
+          "opens": "2026-11-30T17:00:00+00:00",
+          "closes": "2026-12-07T04:00:00+00:00",
+          "own_count": 0
+        }
+      ],
+      "next_visible_open": [
+        "2026-12-14T16:00:00+00:00"
+      ],
+      "submitted": [],
+      "comments": [],
+      "leaderboards": [
+        {
+          "leaderboard": 1004,
+          "score_type": "spot_peer_tournament",
+          "ranked_entries": 286,
+          "coverage_max": 43,
+          "self_entry_key": null,
+          "matched_entries_by_own_user_id": 0,
+          "officially_finalized": false,
+          "own_entry": null
+        }
+      ]
+    }
+  }
+}
