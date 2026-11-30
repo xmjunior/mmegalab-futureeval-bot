@@ -222,6 +222,15 @@
           "retry_at": "2026-11-30T02:27:30.031272+00:00",
           "seconds": 23.42,
           "status": "empty_or_oversized_completion"
+        },
+        {
+          "at": "2026-11-30T07:48:07.035346+00:00",
+          "key": "gemma-4-31b-it/research",
+          "model": "gemma-4-31b-it",
+          "prompt_sha256": "7044dc1b84cbcfa0b10469f0c242027cdfc30d0d03791b788789c897b9adbd61",
+          "retry_at": "2026-11-30T08:48:07.537154+00:00",
+          "seconds": 0.5,
+          "status": "http_503"
         }
       ],
       "cache": {
