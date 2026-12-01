@@ -1533,6 +1533,11 @@
             "completion_tokens": 145,
             "prompt_tokens": 229
           }
+        },
+        "blind": {
+          "model": "openai/gpt-oss-120b",
+          "prompt_sha256": "4d570f1d49249c771903033ed4e080789f89d7a88886fd929f8c5a29bafef856",
+          "status": "leased"
         }
       },
       "resolution": null
