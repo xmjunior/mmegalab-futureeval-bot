@@ -1,64 +1,136 @@
 {
   "cases": 4,
-  "pending": 4,
+  "pending": 2,
   "promotion_allowed": false,
-  "resolved": 0,
+  "resolved": 2,
   "schema": "megalab-arena-score-v1",
   "scores": {
     "C": {
-      "mean_brier": null,
-      "mean_log_loss_nats": null,
-      "paired_scored": 0,
-      "scores_by_case": {},
+      "mean_brier": 0.1673469387755102,
+      "mean_log_loss_nats": 0.5211352673673586,
+      "paired_scored": 2,
+      "scores_by_case": {
+        "ust-promo-v1-20261202-2y": {
+          "brier": 0.23591836734693883,
+          "log_loss_nats": 0.6649763035932491
+        },
+        "ust-promo-v1-20261202-spread": {
+          "brier": 0.09877551020408162,
+          "log_loss_nats": 0.37729423114146804
+        }
+      },
       "submitted": 4
     },
     "calibrated_reference": {
-      "mean_brier": null,
-      "mean_log_loss_nats": null,
-      "paired_scored": 0,
-      "scores_by_case": {},
+      "mean_brier": 0.22119628456984353,
+      "mean_log_loss_nats": 0.634943731572746,
+      "paired_scored": 2,
+      "scores_by_case": {
+        "ust-promo-v1-20261202-2y": {
+          "brier": 0.2656486418164216,
+          "log_loss_nats": 0.7244544560532505
+        },
+        "ust-promo-v1-20261202-spread": {
+          "brier": 0.17674392732326547,
+          "log_loss_nats": 0.5454330070922414
+        }
+      },
       "submitted": 4
     },
     "codex-work-session": {
-      "mean_brier": null,
-      "mean_log_loss_nats": null,
-      "paired_scored": 0,
-      "scores_by_case": {},
+      "mean_brier": 0.18785000000000002,
+      "mean_log_loss_nats": 0.5644326659195653,
+      "paired_scored": 2,
+      "scores_by_case": {
+        "ust-promo-v1-20261202-2y": {
+          "brier": 0.2601,
+          "log_loss_nats": 0.7133498878774648
+        },
+        "ust-promo-v1-20261202-spread": {
+          "brier": 0.11560000000000002,
+          "log_loss_nats": 0.41551544396166595
+        }
+      },
       "submitted": 4
     },
     "coin": {
-      "mean_brier": null,
-      "mean_log_loss_nats": null,
-      "paired_scored": 0,
-      "scores_by_case": {},
+      "mean_brier": 0.25,
+      "mean_log_loss_nats": 0.6931471805599453,
+      "paired_scored": 2,
+      "scores_by_case": {
+        "ust-promo-v1-20261202-2y": {
+          "brier": 0.25,
+          "log_loss_nats": 0.6931471805599453
+        },
+        "ust-promo-v1-20261202-spread": {
+          "brier": 0.25,
+          "log_loss_nats": 0.6931471805599453
+        }
+      },
       "submitted": 4
     },
     "gemini-web-4-neon": {
-      "mean_brier": null,
-      "mean_log_loss_nats": null,
-      "paired_scored": 0,
-      "scores_by_case": {},
+      "mean_brier": 0.17945,
+      "mean_log_loss_nats": 0.5468123735785353,
+      "paired_scored": 2,
+      "scores_by_case": {
+        "ust-promo-v1-20261202-2y": {
+          "brier": 0.25,
+          "log_loss_nats": 0.6931471805599453
+        },
+        "ust-promo-v1-20261202-spread": {
+          "brier": 0.10890000000000001,
+          "log_loss_nats": 0.4004775665971254
+        }
+      },
       "submitted": 4
     },
     "model_mean": {
-      "mean_brier": null,
-      "mean_log_loss_nats": null,
-      "paired_scored": 0,
-      "scores_by_case": {},
+      "mean_brier": 0.17810996108844446,
+      "mean_log_loss_nats": 0.5439663676230942,
+      "paired_scored": 2,
+      "scores_by_case": {
+        "ust-promo-v1-20261202-2y": {
+          "brier": 0.24857337442177782,
+          "log_loss_nats": 0.6902939216440337
+        },
+        "ust-promo-v1-20261202-spread": {
+          "brier": 0.10764654775511112,
+          "log_loss_nats": 0.39763881360215486
+        }
+      },
       "submitted": 4
     },
     "model_reference_mean": {
-      "mean_brier": null,
-      "mean_log_loss_nats": null,
-      "paired_scored": 0,
-      "scores_by_case": {},
+      "mean_brier": 0.17268394877551252,
+      "mean_log_loss_nats": 0.5324848887725387,
+      "paired_scored": 2,
+      "scores_by_case": {
+        "ust-promo-v1-20261202-2y": {
+          "brier": 0.24220454496598876,
+          "log_loss_nats": 0.677554992035463
+        },
+        "ust-promo-v1-20261202-spread": {
+          "brier": 0.1031633525850363,
+          "log_loss_nats": 0.38741478550961445
+        }
+      },
       "submitted": 4
     },
     "openai": {
-      "mean_brier": null,
-      "mean_log_loss_nats": null,
-      "paired_scored": 0,
-      "scores_by_case": {},
+      "mean_brier": 0.167346889796,
+      "mean_log_loss_nats": 0.5211351979230348,
+      "paired_scored": 2,
+      "scores_by_case": {
+        "ust-promo-v1-20261202-2y": {
+          "brier": 0.23591808979599999,
+          "log_loss_nats": 0.6649757480378478
+        },
+        "ust-promo-v1-20261202-spread": {
+          "brier": 0.098775689796,
+          "log_loss_nats": 0.37729464780822164
+        }
+      },
       "submitted": 4
     }
   },
