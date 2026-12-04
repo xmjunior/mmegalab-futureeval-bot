@@ -1,0 +1,3614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RoleClarity · ES / PT-BR</title>
+<meta name="description" content="A transparent demonstration of synthetic Spanish and Brazilian Portuguese job-title normalization, with original and genuinely exported responses.">
+<style>
+:root{color-scheme:light;--ink:#102d3d;--muted:#526975;--line:#d7e3e7;--teal:#087d77;--pale:#e9f6f3;--blue:#1c5c94;--amber:#805309;--amber-bg:#fff5df;--red:#ae2843}*{box-sizing:border-box}body{margin:0;background:#f5f8fa;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}a{color:var(--blue)}.shell{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{border-bottom:1px solid var(--line);background:#fff}.topbar .shell{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0}.wordmark{font-size:21px;font-weight:800;letter-spacing:-.6px}.wordmark span{color:var(--teal)}nav{display:flex;gap:24px}nav a{text-decoration:none;font-size:14px;font-weight:650}.hero{padding:47px 0 23px;display:grid;grid-template-columns:1fr 230px;gap:40px;align-items:center}.eyebrow{color:var(--teal);font-size:12px;text-transform:uppercase;font-weight:750;letter-spacing:.12em}h1{font-size:clamp(32px,4.3vw,48px);line-height:1.1;letter-spacing:-1.5px;margin:12px 0 17px;max-width:700px}h2{font-size:23px;letter-spacing:-.5px;margin:0 0 9px}h3{font-size:17px;margin:0 0 13px}p{margin:0 0 12px}.lead{font-size:17px;color:var(--muted);max-width:690px}.fact-box{padding:20px;background:#fff;border:1px solid var(--line);border-radius:16px}.fact-box strong{display:block;font-size:26px;color:var(--teal)}.small{font-size:13px;color:var(--muted)}.status{background:var(--amber-bg);color:#63420f;border:1px solid #e4cc92;border-radius:12px;padding:15px 19px;display:flex;align-items:flex-start;gap:12px;margin:0 0 22px}.status.ready{background:var(--pale);border-color:#a5cfc5;color:#165b50}.status.failed{background:#fff0f3;border-color:#e8adba;color:#852038}.status-dot{width:9px;height:9px;border-radius:50%;background:currentColor;flex:none;margin-top:7px}.status strong{display:block}.status p{margin:3px 0 0;font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:29px}.stat{border:1px solid var(--line);background:#fff;border-radius:14px;padding:20px}.stat-label{font-size:13px;color:var(--muted);font-weight:650}.stat-value{font-size:30px;line-height:1.2;margin:9px 0;font-weight:750;letter-spacing:-.5px}.stat-note{font-size:12px;color:var(--muted)}.section{scroll-margin-top:15px;background:#fff;border:1px solid var(--line);border-radius:17px;margin-bottom:22px;padding:25px}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:20px}.section-head p{margin-bottom:0;color:var(--muted);font-size:14px}.controls{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;margin-bottom:20px}label{display:block;font-size:12px;font-weight:750;color:var(--muted);margin-bottom:6px}select,input{width:100%;background:#fff;border:1px solid #b4c8d0;border-radius:8px;padding:11px 12px;color:var(--ink);min-width:0}select:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #68b9c0;outline-offset:3px}.title-box{padding:21px;border:1px solid #c7e1df;background:#f2faf8;border-radius:12px;margin-bottom:16px}.badge{display:inline-block;background:#e6eef4;color:#32586c;font-size:11px;font-weight:750;padding:4px 8px;border-radius:6px}.badge.language{background:#d5eeea;color:#1b625b}.title-box blockquote{font-size:21px;font-weight:650;line-height:1.45;margin:11px 0 8px;overflow-wrap:anywhere}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;overflow-wrap:anywhere}.comparison{display:grid;grid-template-columns:1fr 1fr;gap:16px}.response-card{border:1px solid var(--line);border-radius:12px;padding:19px;min-width:0}.response-card.pending{background:#fafcfd;border-style:dashed}.card-header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.card-header h3{margin:0}.mini-status{font-size:11px;color:var(--muted);text-align:right}.field-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #e8eef1;font-size:13px}.field-row:last-child{border:0}.field-row dt{color:var(--muted)}.field-row dd{font-weight:700;margin:0;text-align:right;overflow-wrap:anywhere}.unknown{color:var(--amber)}.empty{padding:24px 0;color:var(--muted);font-size:14px}.empty strong{display:block;color:var(--ink);margin-bottom:9px}.raw{background:#f5f8fa;border:1px solid #e4ebee;padding:14px;border-radius:9px;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace}details{margin-top:17px}summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--blue);padding:5px 0}.notice{padding:12px 15px;background:#f4f7fa;border-radius:8px;color:var(--muted);font-size:13px;margin-top:18px}.table-scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:12px 10px;text-align:left;border-bottom:1px solid #e4ebee;white-space:nowrap}th{font-size:12px;color:var(--muted)}.positive{color:var(--teal)}.negative{color:var(--red)}.evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.evidence-card{border:1px solid var(--line);border-radius:11px;padding:17px}.evidence-card h3{font-size:15px}.evidence-card p{font-size:13px;color:var(--muted)}.provenance{display:grid;grid-template-columns:155px minmax(0,1fr);gap:9px 15px;font-size:12px}.provenance dt{color:var(--muted)}.provenance dd{margin:0;overflow-wrap:anywhere}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}.principles div{padding:0 10px 0 0}.principles strong{font-size:14px;display:block;margin-bottom:6px}.principles p{font-size:13px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:22px 0 35px;color:var(--muted);font-size:12px}footer .shell{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}[hidden]{display:none!important}@media(max-width:720px){.shell{width:min(100% - 26px,1120px)}.hero{grid-template-columns:1fr;padding-top:30px;gap:10px}.fact-box{display:none}.stats{gap:8px}.stat{padding:14px}.stat-value{font-size:24px}.section{padding:18px}.comparison,.evidence-grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr}.principles{grid-template-columns:1fr;gap:7px}.provenance{grid-template-columns:1fr;gap:4px}.provenance dd{margin-bottom:9px}.section-head{display:block}.topbar .shell{padding:14px 0}nav{gap:12px;font-size:12px}.title-box blockquote{font-size:18px}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="shell"><div class="wordmark">Role<span>Clarity</span></div><nav aria-label="Page sections"><a href="#examples">Examples</a><a href="#evidence">Evidence</a></nav></div></header>
+<main class="shell">
+<div class="hero"><div><div class="eyebrow">Adaption Dataset Challenge · ES / PT-BR</div><h1>Clear job titles.<br>Explicit uncertainty.</h1><p class="lead">A synthetic dataset for classifying vacancy titles by function and expressed grade. When a title is ambiguous, the answer should preserve that uncertainty.</p></div><aside class="fact-box"><strong>ES + PT-BR</strong><span class="small">Spanish and Brazilian Portuguese.<br>One explicit annotation contract.</span></aside></div>
+<div class="status" id="status" role="status"><span class="status-dot" aria-hidden="true"></span><div><strong id="statusTitle">Adaptation in progress — no measured improvement yet</strong><p id="statusDetail">Original examples are available. Adapted responses will appear only after an actual export and its measured comparison are loaded.</p></div></div>
+<div class="stats" aria-label="Development comparison summary"><div class="stat"><div class="stat-label">Original · joint accuracy</div><div class="stat-value" id="beforeScore">—</div><div class="stat-note" id="beforeNote">Local development reference</div></div><div class="stat"><div class="stat-label">Adapted · joint accuracy</div><div class="stat-value" id="afterScore">Pending</div><div class="stat-note" id="afterNote">No exported result loaded</div></div><div class="stat"><div class="stat-label">Measured difference</div><div class="stat-value" id="deltaScore">Not measured</div><div class="stat-note">Percentage points · same cases</div></div></div>
+<section class="section" id="examples" aria-labelledby="exampleHeading"><div class="section-head"><div><h2 id="exampleHeading">Inspect an example</h2><p>Compare the same frozen title before and after adaptation.</p></div><span class="badge" id="rowCount">Loading original rows</span></div><div class="controls"><div><label for="language">Language</label><select id="language"><option value="all">Both languages</option><option value="es">Spanish</option><option value="pt-BR">Portuguese · Brazil</option></select></div><div><label for="example">Synthetic vacancy title</label><select id="example"></select></div></div><div class="title-box"><span class="badge language" id="titleLanguage">—</span><blockquote id="jobTitle">Loading example…</blockquote><div class="mono small" id="rowId"></div></div><div class="comparison"><article class="response-card"><div class="card-header"><h3>Original response</h3><span class="mini-status">Frozen lexical baseline</span></div><div id="originalFields"></div><details><summary>Inspect original JSON</summary><pre class="raw" id="originalRaw"></pre></details></article><article class="response-card pending" id="adaptedCard"><div class="card-header"><h3>Adapted response</h3><span class="mini-status" id="adaptedBadge">Awaiting actual export</span></div><div id="adaptedFields"><div class="empty"><strong>No adapted answer is available yet.</strong>This demo does not fill missing results with generated examples or assumed improvements.</div></div><details id="adaptedRawDetails" hidden><summary>Inspect exported JSON</summary><pre class="raw" id="adaptedRaw"></pre></details></article></div><details><summary>Show the builder-visible contract reference</summary><pre class="raw" id="referenceRaw"></pre><p class="small">Development annotation created with AI assistance. This is not an independent expert label or a reserved LAB1 case.</p></details><div class="notice"><strong>UNKNOWN is a valid answer.</strong> Function and grade are resolved independently. “Senior” does not imply management, and a reporting line describes someone else's role.</div></section>
+<section class="section" id="evidence" aria-labelledby="evidenceHeading"><div class="section-head"><div><h2 id="evidenceHeading">Measured evidence</h2><p id="measurementScope">Builder-visible synthetic development references; not the LAB1 holdout.</p></div><span class="badge">Counts and denominators</span></div><div class="table-scroll"><table><thead><tr><th scope="col">Metric</th><th scope="col">Original</th><th scope="col">Adapted</th><th scope="col">Change</th></tr></thead><tbody id="metricsRows"></tbody></table></div><div class="evidence-grid"><article class="evidence-card"><h3>Native Adaption evaluation</h3><p id="nativeResult">No native evaluation file has been loaded.</p></article><article class="evidence-card"><h3>Independent reserved evaluation</h3><p id="independentResult">Not included in this demo. No blind score is implied.</p></article></div><details><summary>Source files and reproducibility</summary><dl class="provenance" id="provenance"></dl><p class="small">File hashes link this presentation to the supplied artifacts. They do not certify platform provenance or establish a production outcome by themselves.</p></details><div class="notice" id="scopeNote"></div></section>
+<div class="principles"><div><strong>Function is separate from grade</strong><p>A title may identify sales or finance while giving no reliable seniority signal.</p></div><div><strong>Every outcome stays visible</strong><p>Positive, zero and negative changes are reported on the same cases.</p></div><div><strong>Synthetic, limited evidence</strong><p>No applicants or client records. No measured hiring outcomes or customer savings.</p></div></div>
+<section class="section" id="downloads"><h2>Download and verify this entry</h2><p>All files below are public synthetic contest artifacts. The original prompts and all 120 IDs remain unchanged; the exported answers were not manually fixed.</p><p><a href="./data/original.jsonl">Original dataset (120 JSONL)</a> · <a href="./data/adaption_raw.jsonl">Native Adaption export (120 JSONL)</a> · <a href="./data/adaption_normalized.jsonl">Comparable improved dataset</a></p><p><a href="./evidence/baseline_development.json">Before</a> · <a href="./evidence/after_development.json">After</a> · <a href="./evidence/full_decision.json">All four corrections and two regressions</a> · <a href="./evidence/native_quality.png">Native quality chart</a> · <a href="./README.md">Methods, scope and limitations</a></p><div class="notice">Independent LAB1 review verified file integrity and development numbers; the separate 80-case blind inference test has NOT been run. No trained model or hiring outcome is claimed.</div></section></main>
+<footer><div class="shell"><div>Mario Belmonte Larrosa · RoleClarity ES/PT-BR · 2026<br>Created with AI assistance. Local, self-contained demonstration.</div><div>Project taxonomy · no model training claimed<br>No automated recruitment decisions.</div></div></footer>
+<noscript><div class="shell"><p>JavaScript is needed to inspect the embedded example data. No network connection is required.</p></div></noscript>
+<script id="demo-data" type="application/json">{
+  "format_version": 1,
+  "project": "RoleClarity ES/PT-BR",
+  "status": "comparison_ready",
+  "dataset_id": "121af726-8a44-43c6-b435-32cc42df6a7a",
+  "run_id": "",
+  "scope": "120 fixed synthetic development cases; 4 corrected and 2 regressed; independent evaluation pending",
+  "measurement_kind": "Builder-visible synthetic development references; not the LAB1 holdout",
+  "before": {
+    "schema_validity": {
+      "count": 120,
+      "denominator": 120
+    },
+    "exact_family": {
+      "count": 118,
+      "denominator": 120
+    },
+    "exact_level": {
+      "count": 118,
+      "denominator": 120
+    },
+    "exact_joint": {
+      "count": 116,
+      "denominator": 120
+    }
+  },
+  "after": {
+    "schema_validity": {
+      "count": 120,
+      "denominator": 120
+    },
+    "exact_family": {
+      "count": 119,
+      "denominator": 120
+    },
+    "exact_level": {
+      "count": 119,
+      "denominator": 120
+    },
+    "exact_joint": {
+      "count": 118,
+      "denominator": 120
+    }
+  },
+  "native_evaluation": {
+    "status": "succeeded",
+    "score_before": 9.0,
+    "score_after": 9.9,
+    "source_sha256": "25b82b3fd9fd1d49f6a152098c5cbaf990ba1af6f093caefff8d87ac98870654"
+  },
+  "independent_evaluation": "Not included in this demo; do not infer a blind score.",
+  "rows": [
+    {
+      "id": "seed-es-001",
+      "language": "es",
+      "title": "Analista financiero junior",
+      "original": {
+        "id": "seed-es-001",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-001\",\"family\":\"FINANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-es-001",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-es-001",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-001\",\"family\":\"FINANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-002",
+      "language": "es",
+      "title": "Especialista sénior en recursos humanos",
+      "original": {
+        "id": "seed-es-002",
+        "family": "HR",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-002\",\"family\":\"HR\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-es-002",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-002",
+        "family": "HR",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-002\",\"family\":\"HR\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-003",
+      "language": "es",
+      "title": "Profesional de ventas de nivel intermedio",
+      "original": {
+        "id": "seed-es-003",
+        "family": "SALES",
+        "level": "PROFESSIONAL",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-003\",\"family\":\"SALES\",\"level\":\"PROFESSIONAL\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-es-003",
+        "insufficient_evidence": false,
+        "level": "PROFESSIONAL"
+      },
+      "adapted": {
+        "id": "seed-es-003",
+        "family": "SALES",
+        "level": "PROFESSIONAL",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-003\",\"family\":\"SALES\",\"level\":\"PROFESSIONAL\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-004",
+      "language": "es",
+      "title": "Gerente de marketing",
+      "original": {
+        "id": "seed-es-004",
+        "family": "MARKETING",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-004\",\"family\":\"MARKETING\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-es-004",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-es-004",
+        "family": "MARKETING",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-004\",\"family\":\"MARKETING\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-005",
+      "language": "es",
+      "title": "Directora de operaciones",
+      "original": {
+        "id": "seed-es-005",
+        "family": "OPERATIONS",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-005\",\"family\":\"OPERATIONS\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "OPERATIONS",
+        "id": "seed-es-005",
+        "insufficient_evidence": false,
+        "level": "DIRECTOR"
+      },
+      "adapted": {
+        "id": "seed-es-005",
+        "family": "OPERATIONS",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-005\",\"family\":\"OPERATIONS\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-006",
+      "language": "es",
+      "title": "Analista de datos en prácticas",
+      "original": {
+        "id": "seed-es-006",
+        "family": "TECH_DATA",
+        "level": "INTERN",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-006\",\"family\":\"TECH_DATA\",\"level\":\"INTERN\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-006",
+        "insufficient_evidence": false,
+        "level": "INTERN"
+      },
+      "adapted": {
+        "id": "seed-es-006",
+        "family": "TECH_DATA",
+        "level": "INTERN",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-006\",\"family\":\"TECH_DATA\",\"level\":\"INTERN\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-007",
+      "language": "es",
+      "title": "Ingeniero civil sénior",
+      "original": {
+        "id": "seed-es-007",
+        "family": "ENGINEERING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-007\",\"family\":\"ENGINEERING\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "ENGINEERING",
+        "id": "seed-es-007",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-007",
+        "family": "ENGINEERING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-007\",\"family\":\"ENGINEERING\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-008",
+      "language": "es",
+      "title": "Supervisora del equipo de logística",
+      "original": {
+        "id": "seed-es-008",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-008\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-008",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "adapted": {
+        "id": "seed-es-008",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-008\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-009",
+      "language": "es",
+      "title": "Abogada junior",
+      "original": {
+        "id": "seed-es-009",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-009\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-es-009",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-es-009",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-009\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-010",
+      "language": "es",
+      "title": "Director general",
+      "original": {
+        "id": "seed-es-010",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-010\",\"family\":\"GENERAL_MANAGEMENT\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "GENERAL_MANAGEMENT",
+        "id": "seed-es-010",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-es-010",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-010\",\"family\":\"GENERAL_MANAGEMENT\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-011",
+      "language": "es",
+      "title": "Supervisora del equipo de atención al cliente",
+      "original": {
+        "id": "seed-es-011",
+        "family": "CUSTOMER_SERVICE",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-011\",\"family\":\"CUSTOMER_SERVICE\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "CUSTOMER_SERVICE",
+        "id": "seed-es-011",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "adapted": {
+        "id": "seed-es-011",
+        "family": "CUSTOMER_SERVICE",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-011\",\"family\":\"CUSTOMER_SERVICE\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-012",
+      "language": "es",
+      "title": "Veterinario sénior",
+      "original": {
+        "id": "seed-es-012",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-012\",\"family\":\"OTHER\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "OTHER",
+        "id": "seed-es-012",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-012",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-012\",\"family\":\"OTHER\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-013",
+      "language": "es",
+      "title": "Analista de tesorería",
+      "original": {
+        "id": "seed-es-013",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-013\",\"family\":\"FINANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-es-013",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-013",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-013\",\"family\":\"FINANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-014",
+      "language": "es",
+      "title": "Especialista en selección de personal",
+      "original": {
+        "id": "seed-es-014",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-014\",\"family\":\"HR\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-es-014",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-014",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-014\",\"family\":\"HR\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-015",
+      "language": "es",
+      "title": "Representante de ventas",
+      "original": {
+        "id": "seed-es-015",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-015\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-es-015",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-015",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-015\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-016",
+      "language": "es",
+      "title": "Especialista en campañas de publicidad",
+      "original": {
+        "id": "seed-es-016",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-016\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-es-016",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-016",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-016\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-017",
+      "language": "es",
+      "title": "Técnico de producción",
+      "original": {
+        "id": "seed-es-017",
+        "family": "OPERATIONS",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-017\",\"family\":\"OPERATIONS\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "OPERATIONS",
+        "id": "seed-es-017",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-017",
+        "family": "OPERATIONS",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-017\",\"family\":\"OPERATIONS\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-018",
+      "language": "es",
+      "title": "Desarrolladora de software",
+      "original": {
+        "id": "seed-es-018",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-018\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-018",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-018",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-018\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-019",
+      "language": "es",
+      "title": "Ingeniero mecánico",
+      "original": {
+        "id": "seed-es-019",
+        "family": "ENGINEERING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-019\",\"family\":\"ENGINEERING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "ENGINEERING",
+        "id": "seed-es-019",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-019",
+        "family": "ENGINEERING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-019\",\"family\":\"ENGINEERING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-020",
+      "language": "es",
+      "title": "Comprador de suministros",
+      "original": {
+        "id": "seed-es-020",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-020\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-020",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-020",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-020\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-021",
+      "language": "es",
+      "title": "Especialista en cumplimiento normativo",
+      "original": {
+        "id": "seed-es-021",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-021\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-es-021",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-021",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-021\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-022",
+      "language": "es",
+      "title": "Gerente de proyectos",
+      "original": {
+        "id": "seed-es-022",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-022\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-022",
+        "insufficient_evidence": true,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-es-022",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-022\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-023",
+      "language": "es",
+      "title": "Agente de atención al cliente",
+      "original": {
+        "id": "seed-es-023",
+        "family": "CUSTOMER_SERVICE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-023\",\"family\":\"CUSTOMER_SERVICE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "CUSTOMER_SERVICE",
+        "id": "seed-es-023",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-023",
+        "family": "CUSTOMER_SERVICE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-023\",\"family\":\"CUSTOMER_SERVICE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-024",
+      "language": "es",
+      "title": "Especialista",
+      "original": {
+        "id": "seed-es-024",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-024\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-024",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-024",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-024\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-025",
+      "language": "es",
+      "title": "Ejecutivo de cuentas comerciales",
+      "original": {
+        "id": "seed-es-025",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-025\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-es-025",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-025",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-025\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-026",
+      "language": "es",
+      "title": "Ejecutiva comercial sénior",
+      "original": {
+        "id": "seed-es-026",
+        "family": "SALES",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-026\",\"family\":\"SALES\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-es-026",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-026",
+        "family": "SALES",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-026\",\"family\":\"SALES\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-027",
+      "language": "es",
+      "title": "Gerente de cuentas",
+      "original": {
+        "id": "seed-es-027",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-027\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-es-027",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-027",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-027\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-028",
+      "language": "es",
+      "title": "Director de arte",
+      "original": {
+        "id": "seed-es-028",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-028\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-es-028",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-028",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-028\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-029",
+      "language": "es",
+      "title": "Director de arte sénior",
+      "original": {
+        "id": "seed-es-029",
+        "family": "MARKETING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-029\",\"family\":\"MARKETING\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-es-029",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-029",
+        "family": "MARKETING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-029\",\"family\":\"MARKETING\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-030",
+      "language": "es",
+      "title": "Coordinadora de marketing",
+      "original": {
+        "id": "seed-es-030",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-030\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-es-030",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-030",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-030\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-031",
+      "language": "es",
+      "title": "Coordinador del equipo de marketing",
+      "original": {
+        "id": "seed-es-031",
+        "family": "MARKETING",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-031\",\"family\":\"MARKETING\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-es-031",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "adapted": {
+        "id": "seed-es-031",
+        "family": "MARKETING",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-031\",\"family\":\"MARKETING\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-032",
+      "language": "es",
+      "title": "Líder de datos",
+      "original": {
+        "id": "seed-es-032",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-032\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-032",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-032",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-032\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-033",
+      "language": "es",
+      "title": "Líder del equipo de datos",
+      "original": {
+        "id": "seed-es-033",
+        "family": "TECH_DATA",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-033\",\"family\":\"TECH_DATA\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-033",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "adapted": {
+        "id": "seed-es-033",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-033\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": false
+    },
+    {
+      "id": "seed-es-034",
+      "language": "es",
+      "title": "Gerente sénior de finanzas",
+      "original": {
+        "id": "seed-es-034",
+        "family": "FINANCE",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-034\",\"family\":\"FINANCE\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-es-034",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-es-034",
+        "family": "FINANCE",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-034\",\"family\":\"FINANCE\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-035",
+      "language": "es",
+      "title": "Analista financiero junior; reporta a la directora de finanzas",
+      "original": {
+        "id": "seed-es-035",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-035\",\"family\":\"FINANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": false,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-es-035",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-es-035",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-035\",\"family\":\"FINANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-036",
+      "language": "es",
+      "title": "Soporte técnico de TI sénior",
+      "original": {
+        "id": "seed-es-036",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-036\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-036",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-036",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-036\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-037",
+      "language": "es",
+      "title": "Analista sénior de finanzas y contabilidad",
+      "original": {
+        "id": "seed-es-037",
+        "family": "FINANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-037\",\"family\":\"FINANCE\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-es-037",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-037",
+        "family": "FINANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-037\",\"family\":\"FINANCE\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-038",
+      "language": "es",
+      "title": "Especialista junior en logística y compras",
+      "original": {
+        "id": "seed-es-038",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-038\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-038",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-es-038",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-038\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-039",
+      "language": "es",
+      "title": "Gerente de ventas y marketing",
+      "original": {
+        "id": "seed-es-039",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-039\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-039",
+        "insufficient_evidence": true,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-es-039",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-039\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-040",
+      "language": "es",
+      "title": "Director de finanzas / gerente de recursos humanos",
+      "original": {
+        "id": "seed-es-040",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-040\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-040",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-040",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-040\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-041",
+      "language": "es",
+      "title": "Analista junior / sénior de datos",
+      "original": {
+        "id": "seed-es-041",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-041\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-041",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-041",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-041\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-042",
+      "language": "es",
+      "title": "Puesto principal: gerente de compras; apoyo secundario a ventas",
+      "original": {
+        "id": "seed-es-042",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-042\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": false,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-042",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-es-042",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-042\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-043",
+      "language": "es",
+      "title": "Especialista sénior en software y datos",
+      "original": {
+        "id": "seed-es-043",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-043\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-043",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-043",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-043\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-044",
+      "language": "es",
+      "title": "Abogada sénior y especialista sénior en compliance",
+      "original": {
+        "id": "seed-es-044",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-044\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-es-044",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-044",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-044\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-045",
+      "language": "es",
+      "title": "Analista de finanzas y reclutamiento",
+      "original": {
+        "id": "seed-es-045",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-045\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-045",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-045",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-045\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-046",
+      "language": "es",
+      "title": "Director de ingeniería civil y producción",
+      "original": {
+        "id": "seed-es-046",
+        "family": "UNKNOWN",
+        "level": "DIRECTOR",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-046\",\"family\":\"UNKNOWN\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-046",
+        "insufficient_evidence": true,
+        "level": "DIRECTOR"
+      },
+      "adapted": {
+        "id": "seed-es-046",
+        "family": "UNKNOWN",
+        "level": "DIRECTOR",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-046\",\"family\":\"UNKNOWN\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-047",
+      "language": "es",
+      "title": "Atención al cliente y soporte de TI junior",
+      "original": {
+        "id": "seed-es-047",
+        "family": "UNKNOWN",
+        "level": "JUNIOR",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-047\",\"family\":\"UNKNOWN\",\"level\":\"JUNIOR\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-047",
+        "insufficient_evidence": true,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-es-047",
+        "family": "UNKNOWN",
+        "level": "JUNIOR",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-047\",\"family\":\"UNKNOWN\",\"level\":\"JUNIOR\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-048",
+      "language": "es",
+      "title": "Músico sénior y traductor sénior",
+      "original": {
+        "id": "seed-es-048",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-048\",\"family\":\"OTHER\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "OTHER",
+        "id": "seed-es-048",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-048",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-048\",\"family\":\"OTHER\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-049",
+      "language": "es",
+      "title": "CFO",
+      "original": {
+        "id": "seed-es-049",
+        "family": "FINANCE",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-049\",\"family\":\"FINANCE\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-es-049",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-es-049",
+        "family": "FINANCE",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-049\",\"family\":\"FINANCE\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-050",
+      "language": "es",
+      "title": "CEO",
+      "original": {
+        "id": "seed-es-050",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-050\",\"family\":\"GENERAL_MANAGEMENT\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "GENERAL_MANAGEMENT",
+        "id": "seed-es-050",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-es-050",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-050\",\"family\":\"GENERAL_MANAGEMENT\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-051",
+      "language": "es",
+      "title": "CTO",
+      "original": {
+        "id": "seed-es-051",
+        "family": "TECH_DATA",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-051\",\"family\":\"TECH_DATA\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-051",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-es-051",
+        "family": "TECH_DATA",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-051\",\"family\":\"TECH_DATA\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-052",
+      "language": "es",
+      "title": "CHRO",
+      "original": {
+        "id": "seed-es-052",
+        "family": "HR",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-052\",\"family\":\"HR\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-es-052",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-es-052",
+        "family": "HR",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-052\",\"family\":\"HR\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-053",
+      "language": "es",
+      "title": "Analista de RRHH Jr.",
+      "original": {
+        "id": "seed-es-053",
+        "family": "HR",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-053\",\"family\":\"HR\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-es-053",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-es-053",
+        "family": "HR",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-053\",\"family\":\"HR\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-054",
+      "language": "es",
+      "title": "Analista TI Sr.",
+      "original": {
+        "id": "seed-es-054",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-054\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-054",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-054",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-054\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-055",
+      "language": "es",
+      "title": "PM",
+      "original": {
+        "id": "seed-es-055",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-055\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-055",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-055",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-055\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-056",
+      "language": "es",
+      "title": "VP",
+      "original": {
+        "id": "seed-es-056",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-056\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-056",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-056",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-056\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-057",
+      "language": "es",
+      "title": "Director de TI",
+      "original": {
+        "id": "seed-es-057",
+        "family": "TECH_DATA",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-057\",\"family\":\"TECH_DATA\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-es-057",
+        "insufficient_evidence": false,
+        "level": "DIRECTOR"
+      },
+      "adapted": {
+        "id": "seed-es-057",
+        "family": "TECH_DATA",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-057\",\"family\":\"TECH_DATA\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-058",
+      "language": "es",
+      "title": "Especialista Sr. en supply chain",
+      "original": {
+        "id": "seed-es-058",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-es-058\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-058",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-es-058",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-es-058\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-059",
+      "language": "es",
+      "title": "HR",
+      "original": {
+        "id": "seed-es-059",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-059\",\"family\":\"HR\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-es-059",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-059",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-059\",\"family\":\"HR\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-es-060",
+      "language": "es",
+      "title": "CA",
+      "original": {
+        "id": "seed-es-060",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-es-060\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-es-060",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-es-060",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-es-060\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-001",
+      "language": "pt-BR",
+      "title": "Analista contábil júnior",
+      "original": {
+        "id": "seed-pt-BR-001",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-001\",\"family\":\"FINANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-001",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-001",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-001\",\"family\":\"FINANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-002",
+      "language": "pt-BR",
+      "title": "Especialista sênior em recrutamento",
+      "original": {
+        "id": "seed-pt-BR-002",
+        "family": "HR",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-002\",\"family\":\"HR\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-pt-BR-002",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-002",
+        "family": "HR",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-002\",\"family\":\"HR\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-003",
+      "language": "pt-BR",
+      "title": "Analista de vendas pleno",
+      "original": {
+        "id": "seed-pt-BR-003",
+        "family": "SALES",
+        "level": "PROFESSIONAL",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-003\",\"family\":\"SALES\",\"level\":\"PROFESSIONAL\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-pt-BR-003",
+        "insufficient_evidence": false,
+        "level": "PROFESSIONAL"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-003",
+        "family": "SALES",
+        "level": "PROFESSIONAL",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-003\",\"family\":\"SALES\",\"level\":\"PROFESSIONAL\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-004",
+      "language": "pt-BR",
+      "title": "Gerente de publicidade",
+      "original": {
+        "id": "seed-pt-BR-004",
+        "family": "MARKETING",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-004\",\"family\":\"MARKETING\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-004",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-004",
+        "family": "MARKETING",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-004\",\"family\":\"MARKETING\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-005",
+      "language": "pt-BR",
+      "title": "Diretor de produção",
+      "original": {
+        "id": "seed-pt-BR-005",
+        "family": "OPERATIONS",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-005\",\"family\":\"OPERATIONS\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "OPERATIONS",
+        "id": "seed-pt-BR-005",
+        "insufficient_evidence": false,
+        "level": "DIRECTOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-005",
+        "family": "OPERATIONS",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-005\",\"family\":\"OPERATIONS\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-006",
+      "language": "pt-BR",
+      "title": "Estagiária de cibersegurança",
+      "original": {
+        "id": "seed-pt-BR-006",
+        "family": "TECH_DATA",
+        "level": "INTERN",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-006\",\"family\":\"TECH_DATA\",\"level\":\"INTERN\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-006",
+        "insufficient_evidence": false,
+        "level": "INTERN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-006",
+        "family": "TECH_DATA",
+        "level": "INTERN",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-006\",\"family\":\"TECH_DATA\",\"level\":\"INTERN\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-007",
+      "language": "pt-BR",
+      "title": "Engenheiro mecânico sênior",
+      "original": {
+        "id": "seed-pt-BR-007",
+        "family": "ENGINEERING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-007\",\"family\":\"ENGINEERING\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "ENGINEERING",
+        "id": "seed-pt-BR-007",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-007",
+        "family": "ENGINEERING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-007\",\"family\":\"ENGINEERING\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-008",
+      "language": "pt-BR",
+      "title": "Supervisora da equipe de suprimentos",
+      "original": {
+        "id": "seed-pt-BR-008",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-008\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-008",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-008",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-008\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-009",
+      "language": "pt-BR",
+      "title": "Advogada júnior",
+      "original": {
+        "id": "seed-pt-BR-009",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-009\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-pt-BR-009",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-009",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-009\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-010",
+      "language": "pt-BR",
+      "title": "Diretora geral",
+      "original": {
+        "id": "seed-pt-BR-010",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-010\",\"family\":\"GENERAL_MANAGEMENT\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "GENERAL_MANAGEMENT",
+        "id": "seed-pt-BR-010",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-010",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-010\",\"family\":\"GENERAL_MANAGEMENT\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-011",
+      "language": "pt-BR",
+      "title": "Supervisor da equipe de atendimento ao cliente",
+      "original": {
+        "id": "seed-pt-BR-011",
+        "family": "CUSTOMER_SERVICE",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-011\",\"family\":\"CUSTOMER_SERVICE\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "CUSTOMER_SERVICE",
+        "id": "seed-pt-BR-011",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-011",
+        "family": "CUSTOMER_SERVICE",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-011\",\"family\":\"CUSTOMER_SERVICE\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-012",
+      "language": "pt-BR",
+      "title": "Padeiro sênior",
+      "original": {
+        "id": "seed-pt-BR-012",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-012\",\"family\":\"OTHER\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "OTHER",
+        "id": "seed-pt-BR-012",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-012",
+        "family": "OPERATIONS",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-012\",\"family\":\"OPERATIONS\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": false
+    },
+    {
+      "id": "seed-pt-BR-013",
+      "language": "pt-BR",
+      "title": "Analista de tesouraria",
+      "original": {
+        "id": "seed-pt-BR-013",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-013\",\"family\":\"FINANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-013",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-013",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-013\",\"family\":\"FINANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-014",
+      "language": "pt-BR",
+      "title": "Especialista em aquisição de talentos",
+      "original": {
+        "id": "seed-pt-BR-014",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-014\",\"family\":\"HR\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-pt-BR-014",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-014",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-014\",\"family\":\"HR\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-015",
+      "language": "pt-BR",
+      "title": "Representante de vendas",
+      "original": {
+        "id": "seed-pt-BR-015",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-015\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-pt-BR-015",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-015",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-015\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-016",
+      "language": "pt-BR",
+      "title": "Analista de campanhas publicitárias",
+      "original": {
+        "id": "seed-pt-BR-016",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-016\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-016",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-016",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-016\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-017",
+      "language": "pt-BR",
+      "title": "Técnica de manufatura",
+      "original": {
+        "id": "seed-pt-BR-017",
+        "family": "OPERATIONS",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-017\",\"family\":\"OPERATIONS\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "OPERATIONS",
+        "id": "seed-pt-BR-017",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-017",
+        "family": "OPERATIONS",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-017\",\"family\":\"OPERATIONS\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-018",
+      "language": "pt-BR",
+      "title": "Desenvolvedora de software",
+      "original": {
+        "id": "seed-pt-BR-018",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-018\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-018",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-018",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-018\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-019",
+      "language": "pt-BR",
+      "title": "Engenheiro civil",
+      "original": {
+        "id": "seed-pt-BR-019",
+        "family": "ENGINEERING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-019\",\"family\":\"ENGINEERING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "ENGINEERING",
+        "id": "seed-pt-BR-019",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-019",
+        "family": "ENGINEERING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-019\",\"family\":\"ENGINEERING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-020",
+      "language": "pt-BR",
+      "title": "Compradora de materiais",
+      "original": {
+        "id": "seed-pt-BR-020",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-020\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-020",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-020",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-020\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-021",
+      "language": "pt-BR",
+      "title": "Especialista em conformidade regulatória",
+      "original": {
+        "id": "seed-pt-BR-021",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-021\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-pt-BR-021",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-021",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-021\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-022",
+      "language": "pt-BR",
+      "title": "Gerente de projetos",
+      "original": {
+        "id": "seed-pt-BR-022",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-022\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-022",
+        "insufficient_evidence": true,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-022",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-022\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-023",
+      "language": "pt-BR",
+      "title": "Agente de atendimento ao cliente",
+      "original": {
+        "id": "seed-pt-BR-023",
+        "family": "CUSTOMER_SERVICE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-023\",\"family\":\"CUSTOMER_SERVICE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "CUSTOMER_SERVICE",
+        "id": "seed-pt-BR-023",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-023",
+        "family": "CUSTOMER_SERVICE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-023\",\"family\":\"CUSTOMER_SERVICE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-024",
+      "language": "pt-BR",
+      "title": "Especialista",
+      "original": {
+        "id": "seed-pt-BR-024",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-024\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-024",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-024",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-024\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-025",
+      "language": "pt-BR",
+      "title": "Executivo de contas comerciais",
+      "original": {
+        "id": "seed-pt-BR-025",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-025\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-pt-BR-025",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-025",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-025\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-026",
+      "language": "pt-BR",
+      "title": "Executiva comercial sênior",
+      "original": {
+        "id": "seed-pt-BR-026",
+        "family": "SALES",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-026\",\"family\":\"SALES\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-pt-BR-026",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-026",
+        "family": "SALES",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-026\",\"family\":\"SALES\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-027",
+      "language": "pt-BR",
+      "title": "Gerente de contas",
+      "original": {
+        "id": "seed-pt-BR-027",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-027\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "SALES",
+        "id": "seed-pt-BR-027",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-027",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-027\",\"family\":\"SALES\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-028",
+      "language": "pt-BR",
+      "title": "Diretor de arte",
+      "original": {
+        "id": "seed-pt-BR-028",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-028\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-028",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-028",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-028\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-029",
+      "language": "pt-BR",
+      "title": "Diretor de arte sênior",
+      "original": {
+        "id": "seed-pt-BR-029",
+        "family": "MARKETING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-029\",\"family\":\"MARKETING\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-029",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-029",
+        "family": "MARKETING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-029\",\"family\":\"MARKETING\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-030",
+      "language": "pt-BR",
+      "title": "Coordenadora de publicidade",
+      "original": {
+        "id": "seed-pt-BR-030",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-030\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-030",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-030",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-030\",\"family\":\"MARKETING\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-031",
+      "language": "pt-BR",
+      "title": "Coordenador da equipe de publicidade",
+      "original": {
+        "id": "seed-pt-BR-031",
+        "family": "MARKETING",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-031\",\"family\":\"MARKETING\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-031",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-031",
+        "family": "MARKETING",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-031\",\"family\":\"MARKETING\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-032",
+      "language": "pt-BR",
+      "title": "Líder de dados",
+      "original": {
+        "id": "seed-pt-BR-032",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-032\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-032",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-032",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-032\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-033",
+      "language": "pt-BR",
+      "title": "Líder da equipe de dados",
+      "original": {
+        "id": "seed-pt-BR-033",
+        "family": "TECH_DATA",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-033\",\"family\":\"TECH_DATA\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-033",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-033",
+        "family": "TECH_DATA",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-033\",\"family\":\"TECH_DATA\",\"level\":\"SUPERVISOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-034",
+      "language": "pt-BR",
+      "title": "Gerente sênior de finanças",
+      "original": {
+        "id": "seed-pt-BR-034",
+        "family": "FINANCE",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-034\",\"family\":\"FINANCE\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-034",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-034",
+        "family": "FINANCE",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-034\",\"family\":\"FINANCE\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-035",
+      "language": "pt-BR",
+      "title": "Analista financeiro júnior; responde à diretora financeira",
+      "original": {
+        "id": "seed-pt-BR-035",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-035\",\"family\":\"FINANCE\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": false,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-035",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-035",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-035\",\"family\":\"FINANCE\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-036",
+      "language": "pt-BR",
+      "title": "Suporte técnico de TI sênior",
+      "original": {
+        "id": "seed-pt-BR-036",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-036\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-036",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-036",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-036\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-037",
+      "language": "pt-BR",
+      "title": "Analista sênior de finanças e contabilidade",
+      "original": {
+        "id": "seed-pt-BR-037",
+        "family": "FINANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-037\",\"family\":\"FINANCE\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-037",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-037",
+        "family": "FINANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-037\",\"family\":\"FINANCE\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-038",
+      "language": "pt-BR",
+      "title": "Especialista júnior em logística e compras",
+      "original": {
+        "id": "seed-pt-BR-038",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-038\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-038",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-038",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-038\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-039",
+      "language": "pt-BR",
+      "title": "Gerente de vendas e marketing",
+      "original": {
+        "id": "seed-pt-BR-039",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-039\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-039",
+        "insufficient_evidence": true,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-039",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-039\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-040",
+      "language": "pt-BR",
+      "title": "Diretor financeiro / gerente de recursos humanos",
+      "original": {
+        "id": "seed-pt-BR-040",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-040\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-040",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-040",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-040\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-041",
+      "language": "pt-BR",
+      "title": "Analista júnior / sênior de dados",
+      "original": {
+        "id": "seed-pt-BR-041",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-041\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-041",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-041",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-041\",\"family\":\"TECH_DATA\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-042",
+      "language": "pt-BR",
+      "title": "Função principal: gerente de compras; apoio secundário a vendas",
+      "original": {
+        "id": "seed-pt-BR-042",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-042\",\"family\":\"UNKNOWN\",\"level\":\"MANAGER\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": false,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-042",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-042",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-042\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"MANAGER\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-043",
+      "language": "pt-BR",
+      "title": "Especialista sênior em software e dados",
+      "original": {
+        "id": "seed-pt-BR-043",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-043\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-043",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-043",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-043\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-044",
+      "language": "pt-BR",
+      "title": "Advogada sênior e especialista sênior em compliance",
+      "original": {
+        "id": "seed-pt-BR-044",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-044\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-pt-BR-044",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-044",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-044\",\"family\":\"LEGAL_COMPLIANCE\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-045",
+      "language": "pt-BR",
+      "title": "Analista de finanças e recrutamento",
+      "original": {
+        "id": "seed-pt-BR-045",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-045\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-045",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-045",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-045\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-046",
+      "language": "pt-BR",
+      "title": "Diretor de engenharia civil e produção",
+      "original": {
+        "id": "seed-pt-BR-046",
+        "family": "UNKNOWN",
+        "level": "DIRECTOR",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-046\",\"family\":\"UNKNOWN\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-046",
+        "insufficient_evidence": true,
+        "level": "DIRECTOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-046",
+        "family": "UNKNOWN",
+        "level": "DIRECTOR",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-046\",\"family\":\"UNKNOWN\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-047",
+      "language": "pt-BR",
+      "title": "Atendimento ao cliente e suporte de TI júnior",
+      "original": {
+        "id": "seed-pt-BR-047",
+        "family": "UNKNOWN",
+        "level": "JUNIOR",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-047\",\"family\":\"UNKNOWN\",\"level\":\"JUNIOR\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-047",
+        "insufficient_evidence": true,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-047",
+        "family": "UNKNOWN",
+        "level": "JUNIOR",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-047\",\"family\":\"UNKNOWN\",\"level\":\"JUNIOR\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-048",
+      "language": "pt-BR",
+      "title": "Músico sênior e tradutora sênior",
+      "original": {
+        "id": "seed-pt-BR-048",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-048\",\"family\":\"OTHER\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "OTHER",
+        "id": "seed-pt-BR-048",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-048",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-048\",\"family\":\"OTHER\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-049",
+      "language": "pt-BR",
+      "title": "CFO (diretor financeiro executivo)",
+      "original": {
+        "id": "seed-pt-BR-049",
+        "family": "FINANCE",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-049\",\"family\":\"FINANCE\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-049",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-049",
+        "family": "FINANCE",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-049\",\"family\":\"FINANCE\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-050",
+      "language": "pt-BR",
+      "title": "CEO (diretora geral)",
+      "original": {
+        "id": "seed-pt-BR-050",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-050\",\"family\":\"GENERAL_MANAGEMENT\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "GENERAL_MANAGEMENT",
+        "id": "seed-pt-BR-050",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-050",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-050\",\"family\":\"GENERAL_MANAGEMENT\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-051",
+      "language": "pt-BR",
+      "title": "CTO (diretor executivo de tecnologia)",
+      "original": {
+        "id": "seed-pt-BR-051",
+        "family": "TECH_DATA",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-051\",\"family\":\"TECH_DATA\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-051",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-051",
+        "family": "TECH_DATA",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-051\",\"family\":\"TECH_DATA\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-052",
+      "language": "pt-BR",
+      "title": "CHRO (diretora executiva de recursos humanos)",
+      "original": {
+        "id": "seed-pt-BR-052",
+        "family": "HR",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-052\",\"family\":\"HR\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-pt-BR-052",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-052",
+        "family": "HR",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-052\",\"family\":\"HR\",\"level\":\"EXECUTIVE\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-053",
+      "language": "pt-BR",
+      "title": "Analista de RH Jr.",
+      "original": {
+        "id": "seed-pt-BR-053",
+        "family": "HR",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-053\",\"family\":\"HR\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-pt-BR-053",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-053",
+        "family": "HR",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-053\",\"family\":\"HR\",\"level\":\"JUNIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-054",
+      "language": "pt-BR",
+      "title": "Analista TI Sr.",
+      "original": {
+        "id": "seed-pt-BR-054",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-054\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-054",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-054",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-054\",\"family\":\"TECH_DATA\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-055",
+      "language": "pt-BR",
+      "title": "PM",
+      "original": {
+        "id": "seed-pt-BR-055",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-055\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-055",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-055",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-055\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-056",
+      "language": "pt-BR",
+      "title": "VP",
+      "original": {
+        "id": "seed-pt-BR-056",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-056\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-056",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-056",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-056\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-057",
+      "language": "pt-BR",
+      "title": "Diretor de TI",
+      "original": {
+        "id": "seed-pt-BR-057",
+        "family": "TECH_DATA",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-057\",\"family\":\"TECH_DATA\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-057",
+        "insufficient_evidence": false,
+        "level": "DIRECTOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-057",
+        "family": "TECH_DATA",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-057\",\"family\":\"TECH_DATA\",\"level\":\"DIRECTOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-058",
+      "language": "pt-BR",
+      "title": "Especialista Sr. em procurement",
+      "original": {
+        "id": "seed-pt-BR-058",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-058\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-058",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-058",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-058\",\"family\":\"LOGISTICS_PROCUREMENT\",\"level\":\"SENIOR\",\"insufficient_evidence\":false}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-059",
+      "language": "pt-BR",
+      "title": "RH",
+      "original": {
+        "id": "seed-pt-BR-059",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-059\",\"family\":\"HR\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "HR",
+        "id": "seed-pt-BR-059",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-059",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-059\",\"family\":\"HR\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    },
+    {
+      "id": "seed-pt-BR-060",
+      "language": "pt-BR",
+      "title": "CA",
+      "original": {
+        "id": "seed-pt-BR-060",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "original_raw": "{\"id\":\"seed-pt-BR-060\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "original_valid": true,
+      "original_matches_reference": true,
+      "reference": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-060",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "adapted": {
+        "id": "seed-pt-BR-060",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "adapted_raw": "{\"id\":\"seed-pt-BR-060\",\"family\":\"UNKNOWN\",\"level\":\"UNKNOWN\",\"insufficient_evidence\":true}",
+      "adapted_valid": true,
+      "adapted_matches_reference": true
+    }
+  ],
+  "provenance": {
+    "original_file": "original.jsonl",
+    "original_sha256": "d402023fc47862f66117b4dc1cdc7546d5937a04170fb9085dba46a5e3a23530",
+    "before_report_sha256": "0e99c8266a12c589bc0c9ab42b027b3940d5dbd291710da0bdf0fbdda0ef3839",
+    "reference_sha256": "cd30766b1fb3694eea2aa6cdc058bfb395a048715279099d542b10c532adf8f3",
+    "adapted_file": "adaption_normalized.jsonl",
+    "adapted_sha256": "7ef4b8c5a7dccb302b999b7307ff579c3190a4a23e49ff82574e79e9de967062",
+    "after_report_sha256": "6876b3dfc9289b796a2c5a7ce3569637fa657ef23806eb2fbf87017158de7c4c"
+  }
+}</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("demo-data").textContent);
+const $=id=>document.getElementById(id);
+const pct=m=>m?`${(100*m.count/m.denominator).toFixed(2)}%`:"Pending";
+const count=m=>m?`${m.count} / ${m.denominator}`:"Pending";
+const difference=(a,b)=>a&&b&&a.denominator===b.denominator?100*(b.count-a.count)/a.denominator:null;
+const pp=d=>d===null?"Not measured":`${d>0?"+":""}${d.toFixed(2)} pp`;
+const put=(id,value)=>{$(id).textContent=value;};
+const metricNames={schema_validity:"Valid output schema",exact_family:"Correct functional family",exact_level:"Correct expressed grade",exact_joint:"Both fields correct"};
+function fields(target,response,valid){
+ target.replaceChildren();
+ if(!response||!valid){const p=document.createElement("p");p.className="empty";p.textContent="The loaded response failed validation. Inspect the actual JSON below; no corrected answer is substituted.";target.append(p);return;}
+ const dl=document.createElement("dl");dl.style.margin="0";
+ for(const [key,label] of [["family","Functional family"],["level","Expressed grade"],["insufficient_evidence","Insufficient evidence"]]){
+  const row=document.createElement("div");row.className="field-row";const dt=document.createElement("dt");dt.textContent=label;const dd=document.createElement("dd");dd.textContent=key==="insufficient_evidence"?(response[key]?"Yes":"No"):response[key].replaceAll("_"," ");if(response[key]==="UNKNOWN")dd.className="unknown";row.append(dt,dd);dl.append(row);
+ }target.append(dl);
+}
+function showExample(){
+ const row=data.rows.find(r=>r.id===$("example").value);if(!row)return;
+ put("jobTitle",row.title);put("titleLanguage",row.language==="es"?"Spanish":"Portuguese · Brazil");put("rowId",row.id);
+ fields($("originalFields"),row.original,row.original_valid);put("originalRaw",row.original_raw);put("referenceRaw",JSON.stringify(row.reference,null,2));
+ const loaded=typeof row.adapted_raw==="string";
+ $("adaptedCard").classList.toggle("pending",!loaded);$("adaptedRawDetails").hidden=!loaded;
+ if(loaded){const outcome=row.original_matches_reference===true&&row.adapted_matches_reference===false?"Regression against development reference":row.original_matches_reference===false&&row.adapted_matches_reference===true?"Correction against development reference":"Actual exported response";put("adaptedBadge",row.adapted_valid?outcome:"Export failed validation");fields($("adaptedFields"),row.adapted,row.adapted_valid);put("adaptedRaw",row.adapted_raw);}
+ else{put("adaptedBadge","Awaiting actual export");const p=document.createElement("p");p.className="empty";p.textContent="No adapted answer is available yet. This demo does not fill missing results with generated examples or assumed improvements.";$("adaptedFields").replaceChildren(p);}
+}
+function filterExamples(){
+ const prior=$("example").value;const rows=data.rows.filter(r=>$("language").value==="all"||r.language===$("language").value);$("example").replaceChildren();
+ for(const row of rows){const option=document.createElement("option");option.value=row.id;option.textContent=`${row.language} · ${row.title}`;$("example").append(option);}
+ if(rows.some(r=>r.id===prior))$("example").value=prior;
+ else if(rows.some(r=>r.id==="seed-es-035"))$("example").value="seed-es-035";
+ put("rowCount",`${rows.length} of ${data.rows.length} original examples`);showExample();
+}
+function initialize(){
+ const before=data.before?.exact_joint;const after=data.after?.exact_joint;const delta=difference(before,after);
+ put("beforeScore",pct(before));put("beforeNote",`${count(before)} · local development reference`);put("afterScore",after?pct(after):"Pending");put("afterNote",after?`${count(after)} · same development reference`:"No valid comparison loaded");put("deltaScore",pp(delta));
+ if(delta!==null)$("deltaScore").className="stat-value "+(delta>0?"positive":delta<0?"negative":"");
+ if(data.status==="comparison_ready"&&after){const corrected=data.rows.filter(r=>r.original_matches_reference===false&&r.adapted_matches_reference===true).length;const regressed=data.rows.filter(r=>r.original_matches_reference===true&&r.adapted_matches_reference===false).length;$("status").classList.add("ready");put("statusTitle","Actual export loaded — measured comparison available");put("statusDetail",`${corrected} corrected cases and ${regressed} regressions against the frozen development reference. Every exported answer is preserved. Independent evaluation is pending.`);}
+ else if(data.status==="validation_failed"){$("status").classList.add("failed");put("statusTitle","Actual export loaded — comparison failed validation");put("statusDetail","Original and exported answers remain visible. No improvement is claimed from an invalid comparison.");}
+ put("measurementScope",data.measurement_kind);put("scopeNote",data.scope+". Counts describe this supplied sample only; translated pairs are not independent labor-market observations.");put("independentResult",data.independent_evaluation);
+ for(const [key,label] of Object.entries(metricNames)){const tr=document.createElement("tr");const a=data.before?.[key],b=data.after?.[key],d=difference(a,b);for(const value of [label,a?`${count(a)} (${pct(a)})`:"Unavailable",b?`${count(b)} (${pct(b)})`:"Pending",pp(d)]){const td=document.createElement("td");td.textContent=value;tr.append(td);}$("metricsRows").append(tr);}
+ const native=data.native_evaluation;if(native){put("nativeResult",native.status==="succeeded"&&Number.isFinite(native.score_before)&&Number.isFinite(native.score_after)?`Platform-reported score: ${native.score_before} → ${native.score_after} on its 0–10 scale. This is separate from the label-accuracy comparison above.`:`Platform evaluation status: ${native.status}. No completed native score is displayed.`);}
+ const entries={"Dataset ID":data.dataset_id||"Not recorded","Run ID":data.run_id||"Not recorded",...data.provenance};if(native?.source_sha256)entries["native_evaluation_sha256"]=native.source_sha256;
+ for(const [key,value] of Object.entries(entries)){const dt=document.createElement("dt");dt.textContent=key.replaceAll("_"," ");const dd=document.createElement("dd");dd.className="mono";dd.textContent=value||"Pending";$("provenance").append(dt,dd);}
+ $("language").addEventListener("change",filterExamples);$("example").addEventListener("change",showExample);filterExamples();
+}initialize();
+</script>
+</body></html>

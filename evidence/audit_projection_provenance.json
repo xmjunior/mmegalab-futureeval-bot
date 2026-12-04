@@ -1,0 +1,13 @@
+{
+  "format_version": 1,
+  "rows": 120,
+  "source_original": "data/original.jsonl",
+  "original_sha256": "d402023fc47862f66117b4dc1cdc7546d5937a04170fb9085dba46a5e3a23530",
+  "source_native_export": "data/adaption_raw.jsonl",
+  "native_export_sha256": "4ffddda9e7d88915cf519be75b6bc8dfe18f20cea8316d3dbe73f1dc5143a2c0",
+  "normalized_file": "data/adaption_normalized.jsonl",
+  "normalized_sha256": "7ef4b8c5a7dccb302b999b7307ff579c3190a4a23e49ff82574e79e9de967062",
+  "projection_file": "data/audit_projection.jsonl",
+  "projection_sha256": "0b79061c8993c34d328f234f5d68487af0db8f3da171716af8b77c87467594be",
+  "note": "Projection only; original row order and actual labels preserved. No private LAB1 questions or oracle are included."
+}

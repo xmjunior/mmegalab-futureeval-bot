@@ -1,0 +1,126 @@
+{
+  "format_version": 1,
+  "decision": "READY_FOR_INDEPENDENT_REVIEW",
+  "scope": "120 fixed synthetic development rows; no blind or production claim",
+  "reconciliation_valid": true,
+  "comparison_valid": true,
+  "before_joint": {
+    "count": 116,
+    "denominator": 120,
+    "rate": 0.9666666666666667
+  },
+  "after_joint": {
+    "count": 118,
+    "denominator": 120,
+    "rate": 0.9833333333333333
+  },
+  "joint_change_percentage_points": 1.6666666666666607,
+  "corrected": 4,
+  "regressed": 2,
+  "changes": [
+    {
+      "id": "seed-es-033",
+      "before": {
+        "id": "seed-es-033",
+        "family": "TECH_DATA",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "after": {
+        "id": "seed-es-033",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "correct_before": true,
+      "correct_after": false
+    },
+    {
+      "id": "seed-es-035",
+      "before": {
+        "id": "seed-es-035",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "after": {
+        "id": "seed-es-035",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "correct_before": false,
+      "correct_after": true
+    },
+    {
+      "id": "seed-es-042",
+      "before": {
+        "id": "seed-es-042",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "after": {
+        "id": "seed-es-042",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "correct_before": false,
+      "correct_after": true
+    },
+    {
+      "id": "seed-pt-BR-012",
+      "before": {
+        "id": "seed-pt-BR-012",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "after": {
+        "id": "seed-pt-BR-012",
+        "family": "OPERATIONS",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "correct_before": true,
+      "correct_after": false
+    },
+    {
+      "id": "seed-pt-BR-035",
+      "before": {
+        "id": "seed-pt-BR-035",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "after": {
+        "id": "seed-pt-BR-035",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "correct_before": false,
+      "correct_after": true
+    },
+    {
+      "id": "seed-pt-BR-042",
+      "before": {
+        "id": "seed-pt-BR-042",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "after": {
+        "id": "seed-pt-BR-042",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "correct_before": false,
+      "correct_after": true
+    }
+  ],
+  "native_evaluation_file": "evidence/native_evaluation.json",
+  "independent_evaluation": "Pending LAB1; candidate preserved unchanged, including both regressions."
+}

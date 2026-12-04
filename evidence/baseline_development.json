@@ -1,0 +1,3195 @@
+{
+  "format_version": "1.0",
+  "evaluation_kind": "local_supplied_labels_only",
+  "comparison_valid": true,
+  "reference_valid": true,
+  "inputs": {
+    "reference": {
+      "path": "data/reference_development.jsonl",
+      "sha256": "cd30766b1fb3694eea2aa6cdc058bfb395a048715279099d542b10c532adf8f3",
+      "rows": 120
+    },
+    "predictions": {
+      "path": "data/original.jsonl",
+      "sha256": "d402023fc47862f66117b4dc1cdc7546d5937a04170fb9085dba46a5e3a23530",
+      "rows": 120
+    }
+  },
+  "expected_rows": 120,
+  "expected_unique_ids": 120,
+  "prediction_file_schema_validity": {
+    "count": 120,
+    "denominator": 120,
+    "rate": 1.0
+  },
+  "metrics": {
+    "expected_rows": 120,
+    "schema_validity": {
+      "count": 120,
+      "denominator": 120,
+      "rate": 1.0
+    },
+    "exact_family": {
+      "count": 118,
+      "denominator": 120,
+      "rate": 0.9833333333333333
+    },
+    "exact_level": {
+      "count": 118,
+      "denominator": 120,
+      "rate": 0.9833333333333333
+    },
+    "exact_joint": {
+      "count": 116,
+      "denominator": 120,
+      "rate": 0.9666666666666667
+    },
+    "abstention": {
+      "family": {
+        "gold_unknown": 20,
+        "gold_known": 100,
+        "correct_abstention": {
+          "count": 20,
+          "denominator": 20,
+          "rate": 1.0
+        },
+        "incorrect_abstention": {
+          "count": 2,
+          "denominator": 100,
+          "rate": 0.02
+        },
+        "under_abstention": {
+          "count": 0,
+          "denominator": 20,
+          "rate": 0.0
+        },
+        "missing_or_invalid_on_gold_unknown": 0,
+        "missing_or_invalid_on_gold_known": 0
+      },
+      "level": {
+        "gold_unknown": 46,
+        "gold_known": 74,
+        "correct_abstention": {
+          "count": 46,
+          "denominator": 46,
+          "rate": 1.0
+        },
+        "incorrect_abstention": {
+          "count": 2,
+          "denominator": 74,
+          "rate": 0.02702702702702703
+        },
+        "under_abstention": {
+          "count": 0,
+          "denominator": 46,
+          "rate": 0.0
+        },
+        "missing_or_invalid_on_gold_unknown": 0,
+        "missing_or_invalid_on_gold_known": 0
+      }
+    },
+    "severe_level_mismatch": {
+      "definition": "crossing explicit management and non-management buckets; UNKNOWN is separate",
+      "management_labels": [
+        "DIRECTOR",
+        "EXECUTIVE",
+        "MANAGER",
+        "SUPERVISOR"
+      ],
+      "non_management_labels": [
+        "INTERN",
+        "JUNIOR",
+        "PROFESSIONAL",
+        "SENIOR"
+      ],
+      "observed_cross_bucket_mismatch": {
+        "count": 0,
+        "denominator": 72,
+        "rate": 0.0
+      },
+      "management_as_non_management": 0,
+      "non_management_as_management": 0,
+      "expected_known_gold": 74,
+      "gold_unknown_excluded": 46,
+      "predicted_unknown_on_known_gold": 2,
+      "missing_or_invalid_on_known_gold": 0
+    }
+  },
+  "by_language": {
+    "es": {
+      "expected_rows": 60,
+      "schema_validity": {
+        "count": 60,
+        "denominator": 60,
+        "rate": 1.0
+      },
+      "exact_family": {
+        "count": 59,
+        "denominator": 60,
+        "rate": 0.9833333333333333
+      },
+      "exact_level": {
+        "count": 59,
+        "denominator": 60,
+        "rate": 0.9833333333333333
+      },
+      "exact_joint": {
+        "count": 58,
+        "denominator": 60,
+        "rate": 0.9666666666666667
+      },
+      "abstention": {
+        "family": {
+          "gold_unknown": 10,
+          "gold_known": 50,
+          "correct_abstention": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "incorrect_abstention": {
+            "count": 1,
+            "denominator": 50,
+            "rate": 0.02
+          },
+          "under_abstention": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "missing_or_invalid_on_gold_unknown": 0,
+          "missing_or_invalid_on_gold_known": 0
+        },
+        "level": {
+          "gold_unknown": 23,
+          "gold_known": 37,
+          "correct_abstention": {
+            "count": 23,
+            "denominator": 23,
+            "rate": 1.0
+          },
+          "incorrect_abstention": {
+            "count": 1,
+            "denominator": 37,
+            "rate": 0.02702702702702703
+          },
+          "under_abstention": {
+            "count": 0,
+            "denominator": 23,
+            "rate": 0.0
+          },
+          "missing_or_invalid_on_gold_unknown": 0,
+          "missing_or_invalid_on_gold_known": 0
+        }
+      },
+      "severe_level_mismatch": {
+        "definition": "crossing explicit management and non-management buckets; UNKNOWN is separate",
+        "management_labels": [
+          "DIRECTOR",
+          "EXECUTIVE",
+          "MANAGER",
+          "SUPERVISOR"
+        ],
+        "non_management_labels": [
+          "INTERN",
+          "JUNIOR",
+          "PROFESSIONAL",
+          "SENIOR"
+        ],
+        "observed_cross_bucket_mismatch": {
+          "count": 0,
+          "denominator": 36,
+          "rate": 0.0
+        },
+        "management_as_non_management": 0,
+        "non_management_as_management": 0,
+        "expected_known_gold": 37,
+        "gold_unknown_excluded": 23,
+        "predicted_unknown_on_known_gold": 1,
+        "missing_or_invalid_on_known_gold": 0
+      }
+    },
+    "pt-BR": {
+      "expected_rows": 60,
+      "schema_validity": {
+        "count": 60,
+        "denominator": 60,
+        "rate": 1.0
+      },
+      "exact_family": {
+        "count": 59,
+        "denominator": 60,
+        "rate": 0.9833333333333333
+      },
+      "exact_level": {
+        "count": 59,
+        "denominator": 60,
+        "rate": 0.9833333333333333
+      },
+      "exact_joint": {
+        "count": 58,
+        "denominator": 60,
+        "rate": 0.9666666666666667
+      },
+      "abstention": {
+        "family": {
+          "gold_unknown": 10,
+          "gold_known": 50,
+          "correct_abstention": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "incorrect_abstention": {
+            "count": 1,
+            "denominator": 50,
+            "rate": 0.02
+          },
+          "under_abstention": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "missing_or_invalid_on_gold_unknown": 0,
+          "missing_or_invalid_on_gold_known": 0
+        },
+        "level": {
+          "gold_unknown": 23,
+          "gold_known": 37,
+          "correct_abstention": {
+            "count": 23,
+            "denominator": 23,
+            "rate": 1.0
+          },
+          "incorrect_abstention": {
+            "count": 1,
+            "denominator": 37,
+            "rate": 0.02702702702702703
+          },
+          "under_abstention": {
+            "count": 0,
+            "denominator": 23,
+            "rate": 0.0
+          },
+          "missing_or_invalid_on_gold_unknown": 0,
+          "missing_or_invalid_on_gold_known": 0
+        }
+      },
+      "severe_level_mismatch": {
+        "definition": "crossing explicit management and non-management buckets; UNKNOWN is separate",
+        "management_labels": [
+          "DIRECTOR",
+          "EXECUTIVE",
+          "MANAGER",
+          "SUPERVISOR"
+        ],
+        "non_management_labels": [
+          "INTERN",
+          "JUNIOR",
+          "PROFESSIONAL",
+          "SENIOR"
+        ],
+        "observed_cross_bucket_mismatch": {
+          "count": 0,
+          "denominator": 36,
+          "rate": 0.0
+        },
+        "management_as_non_management": 0,
+        "non_management_as_management": 0,
+        "expected_known_gold": 37,
+        "gold_unknown_excluded": 23,
+        "predicted_unknown_on_known_gold": 1,
+        "missing_or_invalid_on_known_gold": 0
+      }
+    }
+  },
+  "errors": [],
+  "details": [
+    {
+      "id": "seed-es-001",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        1
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-es-001",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-es-001",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-002",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        2
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-es-002",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-002",
+        "family": "HR",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-003",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        3
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-es-003",
+        "insufficient_evidence": false,
+        "level": "PROFESSIONAL"
+      },
+      "predicted": {
+        "id": "seed-es-003",
+        "family": "SALES",
+        "level": "PROFESSIONAL",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-004",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        4
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-es-004",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-es-004",
+        "family": "MARKETING",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-005",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        5
+      ],
+      "expected": {
+        "family": "OPERATIONS",
+        "id": "seed-es-005",
+        "insufficient_evidence": false,
+        "level": "DIRECTOR"
+      },
+      "predicted": {
+        "id": "seed-es-005",
+        "family": "OPERATIONS",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-006",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        6
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-006",
+        "insufficient_evidence": false,
+        "level": "INTERN"
+      },
+      "predicted": {
+        "id": "seed-es-006",
+        "family": "TECH_DATA",
+        "level": "INTERN",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-007",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        7
+      ],
+      "expected": {
+        "family": "ENGINEERING",
+        "id": "seed-es-007",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-007",
+        "family": "ENGINEERING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-008",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        8
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-008",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "predicted": {
+        "id": "seed-es-008",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-009",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        9
+      ],
+      "expected": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-es-009",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-es-009",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-010",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        10
+      ],
+      "expected": {
+        "family": "GENERAL_MANAGEMENT",
+        "id": "seed-es-010",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-es-010",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-011",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        11
+      ],
+      "expected": {
+        "family": "CUSTOMER_SERVICE",
+        "id": "seed-es-011",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "predicted": {
+        "id": "seed-es-011",
+        "family": "CUSTOMER_SERVICE",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-012",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        12
+      ],
+      "expected": {
+        "family": "OTHER",
+        "id": "seed-es-012",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-012",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-013",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        13
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-es-013",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-013",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-014",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        14
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-es-014",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-014",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-015",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        15
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-es-015",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-015",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-016",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        16
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-es-016",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-016",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-017",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        17
+      ],
+      "expected": {
+        "family": "OPERATIONS",
+        "id": "seed-es-017",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-017",
+        "family": "OPERATIONS",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-018",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        18
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-018",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-018",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-019",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        19
+      ],
+      "expected": {
+        "family": "ENGINEERING",
+        "id": "seed-es-019",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-019",
+        "family": "ENGINEERING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-020",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        20
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-020",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-020",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-021",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        21
+      ],
+      "expected": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-es-021",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-021",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-022",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        22
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-022",
+        "insufficient_evidence": true,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-es-022",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-023",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        23
+      ],
+      "expected": {
+        "family": "CUSTOMER_SERVICE",
+        "id": "seed-es-023",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-023",
+        "family": "CUSTOMER_SERVICE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-024",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        24
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-024",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-024",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-025",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        25
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-es-025",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-025",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-026",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        26
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-es-026",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-026",
+        "family": "SALES",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-027",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        27
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-es-027",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-027",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-028",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        28
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-es-028",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-028",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-029",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        29
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-es-029",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-029",
+        "family": "MARKETING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-030",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        30
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-es-030",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-030",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-031",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        31
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-es-031",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "predicted": {
+        "id": "seed-es-031",
+        "family": "MARKETING",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-032",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        32
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-032",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-032",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-033",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        33
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-033",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "predicted": {
+        "id": "seed-es-033",
+        "family": "TECH_DATA",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-034",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        34
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-es-034",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-es-034",
+        "family": "FINANCE",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-035",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        35
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-es-035",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-es-035",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": false,
+      "joint_correct": false
+    },
+    {
+      "id": "seed-es-036",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        36
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-036",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-036",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-037",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        37
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-es-037",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-037",
+        "family": "FINANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-038",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        38
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-038",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-es-038",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-039",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        39
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-039",
+        "insufficient_evidence": true,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-es-039",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-040",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        40
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-040",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-040",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-041",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        41
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-041",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-041",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-042",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        42
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-042",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-es-042",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "family_correct": false,
+      "level_correct": true,
+      "joint_correct": false
+    },
+    {
+      "id": "seed-es-043",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        43
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-043",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-043",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-044",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        44
+      ],
+      "expected": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-es-044",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-044",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-045",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        45
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-045",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-045",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-046",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        46
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-046",
+        "insufficient_evidence": true,
+        "level": "DIRECTOR"
+      },
+      "predicted": {
+        "id": "seed-es-046",
+        "family": "UNKNOWN",
+        "level": "DIRECTOR",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-047",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        47
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-047",
+        "insufficient_evidence": true,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-es-047",
+        "family": "UNKNOWN",
+        "level": "JUNIOR",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-048",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        48
+      ],
+      "expected": {
+        "family": "OTHER",
+        "id": "seed-es-048",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-048",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-049",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        49
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-es-049",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-es-049",
+        "family": "FINANCE",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-050",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        50
+      ],
+      "expected": {
+        "family": "GENERAL_MANAGEMENT",
+        "id": "seed-es-050",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-es-050",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-051",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        51
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-051",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-es-051",
+        "family": "TECH_DATA",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-052",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        52
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-es-052",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-es-052",
+        "family": "HR",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-053",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        53
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-es-053",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-es-053",
+        "family": "HR",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-054",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        54
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-054",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-054",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-055",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        55
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-055",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-055",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-056",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        56
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-056",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-056",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-057",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        57
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-es-057",
+        "insufficient_evidence": false,
+        "level": "DIRECTOR"
+      },
+      "predicted": {
+        "id": "seed-es-057",
+        "family": "TECH_DATA",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-058",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        58
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-es-058",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-es-058",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-059",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        59
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-es-059",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-059",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-es-060",
+      "language": "es",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        60
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-es-060",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-es-060",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-001",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        61
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-001",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-001",
+        "family": "FINANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-002",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        62
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-pt-BR-002",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-002",
+        "family": "HR",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-003",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        63
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-pt-BR-003",
+        "insufficient_evidence": false,
+        "level": "PROFESSIONAL"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-003",
+        "family": "SALES",
+        "level": "PROFESSIONAL",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-004",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        64
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-004",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-004",
+        "family": "MARKETING",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-005",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        65
+      ],
+      "expected": {
+        "family": "OPERATIONS",
+        "id": "seed-pt-BR-005",
+        "insufficient_evidence": false,
+        "level": "DIRECTOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-005",
+        "family": "OPERATIONS",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-006",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        66
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-006",
+        "insufficient_evidence": false,
+        "level": "INTERN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-006",
+        "family": "TECH_DATA",
+        "level": "INTERN",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-007",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        67
+      ],
+      "expected": {
+        "family": "ENGINEERING",
+        "id": "seed-pt-BR-007",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-007",
+        "family": "ENGINEERING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-008",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        68
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-008",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-008",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-009",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        69
+      ],
+      "expected": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-pt-BR-009",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-009",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-010",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        70
+      ],
+      "expected": {
+        "family": "GENERAL_MANAGEMENT",
+        "id": "seed-pt-BR-010",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-010",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-011",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        71
+      ],
+      "expected": {
+        "family": "CUSTOMER_SERVICE",
+        "id": "seed-pt-BR-011",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-011",
+        "family": "CUSTOMER_SERVICE",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-012",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        72
+      ],
+      "expected": {
+        "family": "OTHER",
+        "id": "seed-pt-BR-012",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-012",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-013",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        73
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-013",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-013",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-014",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        74
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-pt-BR-014",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-014",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-015",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        75
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-pt-BR-015",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-015",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-016",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        76
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-016",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-016",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-017",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        77
+      ],
+      "expected": {
+        "family": "OPERATIONS",
+        "id": "seed-pt-BR-017",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-017",
+        "family": "OPERATIONS",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-018",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        78
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-018",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-018",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-019",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        79
+      ],
+      "expected": {
+        "family": "ENGINEERING",
+        "id": "seed-pt-BR-019",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-019",
+        "family": "ENGINEERING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-020",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        80
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-020",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-020",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-021",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        81
+      ],
+      "expected": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-pt-BR-021",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-021",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-022",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        82
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-022",
+        "insufficient_evidence": true,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-022",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-023",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        83
+      ],
+      "expected": {
+        "family": "CUSTOMER_SERVICE",
+        "id": "seed-pt-BR-023",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-023",
+        "family": "CUSTOMER_SERVICE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-024",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        84
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-024",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-024",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-025",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        85
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-pt-BR-025",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-025",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-026",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        86
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-pt-BR-026",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-026",
+        "family": "SALES",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-027",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        87
+      ],
+      "expected": {
+        "family": "SALES",
+        "id": "seed-pt-BR-027",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-027",
+        "family": "SALES",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-028",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        88
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-028",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-028",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-029",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        89
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-029",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-029",
+        "family": "MARKETING",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-030",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        90
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-030",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-030",
+        "family": "MARKETING",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-031",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        91
+      ],
+      "expected": {
+        "family": "MARKETING",
+        "id": "seed-pt-BR-031",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-031",
+        "family": "MARKETING",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-032",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        92
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-032",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-032",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-033",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        93
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-033",
+        "insufficient_evidence": false,
+        "level": "SUPERVISOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-033",
+        "family": "TECH_DATA",
+        "level": "SUPERVISOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-034",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        94
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-034",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-034",
+        "family": "FINANCE",
+        "level": "MANAGER",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-035",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        95
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-035",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-035",
+        "family": "FINANCE",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": false,
+      "joint_correct": false
+    },
+    {
+      "id": "seed-pt-BR-036",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        96
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-036",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-036",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-037",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        97
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-037",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-037",
+        "family": "FINANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-038",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        98
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-038",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-038",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-039",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        99
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-039",
+        "insufficient_evidence": true,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-039",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-040",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        100
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-040",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-040",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-041",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        101
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-041",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-041",
+        "family": "TECH_DATA",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-042",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        102
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-042",
+        "insufficient_evidence": false,
+        "level": "MANAGER"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-042",
+        "family": "UNKNOWN",
+        "level": "MANAGER",
+        "insufficient_evidence": true
+      },
+      "family_correct": false,
+      "level_correct": true,
+      "joint_correct": false
+    },
+    {
+      "id": "seed-pt-BR-043",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        103
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-043",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-043",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-044",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        104
+      ],
+      "expected": {
+        "family": "LEGAL_COMPLIANCE",
+        "id": "seed-pt-BR-044",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-044",
+        "family": "LEGAL_COMPLIANCE",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-045",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        105
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-045",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-045",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-046",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        106
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-046",
+        "insufficient_evidence": true,
+        "level": "DIRECTOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-046",
+        "family": "UNKNOWN",
+        "level": "DIRECTOR",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-047",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        107
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-047",
+        "insufficient_evidence": true,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-047",
+        "family": "UNKNOWN",
+        "level": "JUNIOR",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-048",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        108
+      ],
+      "expected": {
+        "family": "OTHER",
+        "id": "seed-pt-BR-048",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-048",
+        "family": "OTHER",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-049",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        109
+      ],
+      "expected": {
+        "family": "FINANCE",
+        "id": "seed-pt-BR-049",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-049",
+        "family": "FINANCE",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-050",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        110
+      ],
+      "expected": {
+        "family": "GENERAL_MANAGEMENT",
+        "id": "seed-pt-BR-050",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-050",
+        "family": "GENERAL_MANAGEMENT",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-051",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        111
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-051",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-051",
+        "family": "TECH_DATA",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-052",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        112
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-pt-BR-052",
+        "insufficient_evidence": false,
+        "level": "EXECUTIVE"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-052",
+        "family": "HR",
+        "level": "EXECUTIVE",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-053",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        113
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-pt-BR-053",
+        "insufficient_evidence": false,
+        "level": "JUNIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-053",
+        "family": "HR",
+        "level": "JUNIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-054",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        114
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-054",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-054",
+        "family": "TECH_DATA",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-055",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        115
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-055",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-055",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-056",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        116
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-056",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-056",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-057",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        117
+      ],
+      "expected": {
+        "family": "TECH_DATA",
+        "id": "seed-pt-BR-057",
+        "insufficient_evidence": false,
+        "level": "DIRECTOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-057",
+        "family": "TECH_DATA",
+        "level": "DIRECTOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-058",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        118
+      ],
+      "expected": {
+        "family": "LOGISTICS_PROCUREMENT",
+        "id": "seed-pt-BR-058",
+        "insufficient_evidence": false,
+        "level": "SENIOR"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-058",
+        "family": "LOGISTICS_PROCUREMENT",
+        "level": "SENIOR",
+        "insufficient_evidence": false
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-059",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        119
+      ],
+      "expected": {
+        "family": "HR",
+        "id": "seed-pt-BR-059",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-059",
+        "family": "HR",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    },
+    {
+      "id": "seed-pt-BR-060",
+      "language": "pt-BR",
+      "status": "valid",
+      "reasons": [],
+      "prediction_lines": [
+        120
+      ],
+      "expected": {
+        "family": "UNKNOWN",
+        "id": "seed-pt-BR-060",
+        "insufficient_evidence": true,
+        "level": "UNKNOWN"
+      },
+      "predicted": {
+        "id": "seed-pt-BR-060",
+        "family": "UNKNOWN",
+        "level": "UNKNOWN",
+        "insufficient_evidence": true
+      },
+      "family_correct": true,
+      "level_correct": true,
+      "joint_correct": true
+    }
+  ],
+  "limitations": [
+    "No model, provider or native Adaption evaluation was run.",
+    "Invalid reference data suppresses scores because the gold denominator is not trustworthy.",
+    "All expected IDs remain in accuracy denominators when predictions are missing, duplicate or invalid.",
+    "Unexpected rows and file errors invalidate the comparison even when expected-ID scores are high."
+  ]
+}

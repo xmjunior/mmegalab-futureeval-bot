@@ -1,0 +1,14 @@
+{
+  "reconciliation_valid": true,
+  "expected_rows": 120,
+  "export_rows": 120,
+  "matched_unchanged_prompts": 120,
+  "original_sha256": "d402023fc47862f66117b4dc1cdc7546d5937a04170fb9085dba46a5e3a23530",
+  "export_sha256": "4ffddda9e7d88915cf519be75b6bc8dfe18f20cea8316d3dbe73f1dc5143a2c0",
+  "column_mapping": {
+    "instruction": "instruction",
+    "response": "enhanced_completion"
+  },
+  "errors": [],
+  "limitation": "Input identity only; output schema and semantic accuracy require evaluate.py."
+}

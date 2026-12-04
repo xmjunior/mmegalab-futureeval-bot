@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "status": "succeeded",
+  "source": "Authenticated Adaption Measure UI; chart downloaded using the native Download chart control",
+  "original_dataset_id": "38c84474-21ee-47c0-90c7-3f3ce13855b5",
+  "adapted_dataset_id": "121af726-8a44-43c6-b435-32cc42df6a7a",
+  "rows": 120,
+  "quality": {
+    "score_before": 9.0,
+    "score_after": 9.9,
+    "maximum": 10,
+    "reported_relative_change_percent": 10.0
+  },
+  "grade": {
+    "before": "A",
+    "after": "A"
+  },
+  "percentile": {
+    "before": 43.9,
+    "after": 57.7
+  },
+  "chart": {
+    "path": "evidence/native_quality.png",
+    "sha256": "b8964e23febd58a5e89256ddefcbd67c6592b5d80d20a6ab54832b257e1bfd2e"
+  },
+  "limitations": [
+    "Displayed quality values are rounded platform diagnostics, not exact semantic-label accuracy.",
+    "This JSON is a UI transcription; the PNG is the unchanged platform download."
+  ]
+}
