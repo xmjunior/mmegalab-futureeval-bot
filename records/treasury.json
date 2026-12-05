@@ -281,7 +281,13 @@
         "question_text": "Will the US Treasury 10-year par yield exceed 4.99% on the first reported observation dated on or after 2026-12-03?",
         "resolution_criteria": "YES if the US Treasury daily BC_10YEAR is strictly above 4.99% on the first available observation dated 2026-12-03 through 2026-12-09, inclusive. Equality resolves NO."
       },
-      "resolution": null,
+      "resolution": {
+        "observed_date": "2026-12-03",
+        "outcome": 1,
+        "raw_sha256": "cda4ef1c03a198c8d4f157aa191b7d36a981ddbf363bb12651c87c79341c125e",
+        "retrieved_at": "2026-12-05T01:52:30.961153+00:00",
+        "value_percent": "5.08"
+      },
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "strategies": {
         "A": {
@@ -348,12 +354,12 @@
         "resolved_n": 0
       },
       "C": {
-        "brier": null,
-        "mean_forecast_minus_event_rate": null,
-        "nats_log_loss": null,
+        "brier": 0.6049382716049383,
+        "mean_forecast_minus_event_rate": -0.7777777777777778,
+        "nats_log_loss": 1.5040773967762742,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 0
+        "resolved_n": 1
       },
       "D": {
         "brier": null,
@@ -372,12 +378,12 @@
         "resolved_n": 0
       },
       "F": {
-        "brier": null,
-        "mean_forecast_minus_event_rate": null,
-        "nats_log_loss": null,
+        "brier": 0.6049382716049383,
+        "mean_forecast_minus_event_rate": -0.7777777777777778,
+        "nats_log_loss": 1.5040773967762742,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 0
+        "resolved_n": 1
       },
       "champion": {
         "brier": null,
@@ -388,15 +394,15 @@
         "resolved_n": 0
       },
       "coin": {
-        "brier": null,
-        "mean_forecast_minus_event_rate": null,
-        "nats_log_loss": null,
+        "brier": 0.25,
+        "mean_forecast_minus_event_rate": -0.5,
+        "nats_log_loss": 0.6931471805599453,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 0
+        "resolved_n": 1
       }
     },
     "cases_issued": 2,
-    "cases_resolved": 0
+    "cases_resolved": 1
   }
 }

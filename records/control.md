@@ -1,6 +1,6 @@
 # Control de competiciones de megalab-mario-bot
 
-Observación UTC: 2026-12-04T20:10:39.010529+00:00. [Ejecución 47415818642](https://github.com/xmjunior/mmegalab-futureeval-bot/actions/runs/47415818642) por `workflow_dispatch`. [Código del control](https://github.com/xmjunior/mmegalab-futureeval-bot/commit/9e3cecf3189ffcc70e3b3f9b6db1137b4a09ac6f).
+Observación UTC: 2026-12-05T01:52:43.279679+00:00. [Ejecución 47464087022](https://github.com/xmjunior/mmegalab-futureeval-bot/actions/runs/47464087022) por `schedule`. [Código del control](https://github.com/xmjunior/mmegalab-futureeval-bot/commit/9e3cecf3189ffcc70e3b3f9b6db1137b4a09ac6f).
 
 | Torneo | Participación en la API | Pronósticos aceptados | Oportunidades desde el alta | Puesto | Peer Score | Comentarios privados vinculados |
 |---|---|---:|---:|---:|---:|---:|
@@ -10,7 +10,7 @@ Observación UTC: 2026-12-04T20:10:39.010529+00:00. [Ejecución 47415818642](htt
 
 La cobertura compara preguntas aceptadas con ventanas que coincidieron con la vida de la cuenta. Un guion indica que el organizador todavía no asignó ese dato o que la lectura quedó incompleta.
 
-MiniBench C: 0 pares resueltos. Treasury: 0 casos propios resueltos. Consulta los JSON de cada registro para ver fechas, resultados de los pasos y fallos del proveedor.
+MiniBench C: 0 pares resueltos. Treasury: 1 casos propios resueltos. Consulta los JSON de cada registro para ver fechas, resultados de los pasos y fallos del proveedor.
 
 Panel propio de Treasury. 2 de 4 casos resueltos, 5 estrategias registradas. [Probabilidades, Brier y pérdida logarítmica](https://github.com/xmjunior/mmegalab-futureeval-bot/blob/research/champion-observations/records/promo-score.json).
 
