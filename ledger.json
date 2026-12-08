@@ -2308,9 +2308,17 @@
       "design_sha256": "af929f195ddcb3d20db7d8064658bc34bbb63929ea0d301f1df2277585b13758",
       "models": {
         "anchored": {
+          "issued_utc": "2026-12-08T07:52:07.304605+00:00",
           "model": "openai/gpt-oss-120b",
+          "p": 0.475,
           "prompt_sha256": "1aec6f1088d8c25b11c0e5d266637c64c656bbfbc4a46f6db6d1f4036344e384",
-          "status": "leased"
+          "response_sha256": "b62396b4f9fe66e4f9d6839f3566296a4e02adcebff0587082542af26566df2e",
+          "sha256": "c3c6ba9dec39a662d4820797621d024d58ac4027b5fc2234a8b31fa92bb4ad58",
+          "status": "sealed",
+          "tokens": {
+            "completion_tokens": 80,
+            "prompt_tokens": 229
+          }
         },
         "blind": {
           "issued_utc": "2026-12-08T07:52:03.930850+00:00",
@@ -2334,7 +2342,7 @@
     "additional_cost_usd": 0,
     "issued": 3,
     "model_coverage": {
-      "anchored": 2,
+      "anchored": 3,
       "blind": 3
     },
     "paired": 1,
