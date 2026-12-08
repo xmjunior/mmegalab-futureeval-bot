@@ -2307,6 +2307,11 @@
       },
       "design_sha256": "af929f195ddcb3d20db7d8064658bc34bbb63929ea0d301f1df2277585b13758",
       "models": {
+        "anchored": {
+          "model": "openai/gpt-oss-120b",
+          "prompt_sha256": "1aec6f1088d8c25b11c0e5d266637c64c656bbfbc4a46f6db6d1f4036344e384",
+          "status": "leased"
+        },
         "blind": {
           "issued_utc": "2026-12-08T07:52:03.930850+00:00",
           "model": "openai/gpt-oss-120b",
