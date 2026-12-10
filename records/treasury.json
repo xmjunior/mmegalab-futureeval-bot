@@ -111,7 +111,13 @@
         "question_text": "Will the US Treasury 10-year par yield exceed 4.87% on the first reported observation dated on or after 2026-12-08?",
         "resolution_criteria": "YES if the US Treasury daily BC_10YEAR is strictly above 4.87% on the first available observation dated 2026-12-08 through 2026-12-14, inclusive. Equality resolves NO."
       },
-      "resolution": null,
+      "resolution": {
+        "observed_date": "2026-12-08",
+        "outcome": 1,
+        "raw_sha256": "627d8f7d3f588f07799e3a82c30c1f19727103716da788894959677dce8e2989",
+        "retrieved_at": "2026-12-10T08:06:25.388132+00:00",
+        "value_percent": "5.01"
+      },
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "strategies": {
         "A": {
@@ -550,12 +556,12 @@
         "resolved_n": 0
       },
       "C": {
-        "brier": 0.6049382716049383,
-        "mean_forecast_minus_event_rate": -0.7777777777777778,
-        "nats_log_loss": 1.5040773967762742,
+        "brier": 0.34980641390897804,
+        "mean_forecast_minus_event_rate": -0.5427350427350428,
+        "nats_log_loss": 0.9359010884507958,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 1
+        "resolved_n": 2
       },
       "D": {
         "brier": null,
@@ -595,10 +601,10 @@
         "nats_log_loss": 0.6931471805599453,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 1
+        "resolved_n": 2
       }
     },
     "cases_issued": 3,
-    "cases_resolved": 1
+    "cases_resolved": 2
   }
 }
