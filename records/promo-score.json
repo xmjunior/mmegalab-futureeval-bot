@@ -54,9 +54,9 @@
   "coverage": {
     "cases": 4,
     "correlated_panel": true,
-    "pending": 2,
+    "pending": 0,
     "promotion_allowed": false,
-    "resolved": 2,
+    "resolved": 4,
     "target_dates": 2,
     "void": 0
   },
@@ -83,14 +83,36 @@
       "threshold": "0.30",
       "unit": "percentage_points",
       "value": "0.21"
+    },
+    "ust-promo-v1-20261209-2y": {
+      "observed_date": "2026-12-09",
+      "outcome": 1,
+      "recorded_utc": "2026-12-11T00:15:55.400249+00:00",
+      "source_sha256": "d255074e57ce7d285b6434efdc2b84d2259d63dc94d4287be4c187d7dbe29955",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "status": "resolved",
+      "threshold": "4.65",
+      "unit": "percent",
+      "value": "4.78"
+    },
+    "ust-promo-v1-20261209-spread": {
+      "observed_date": "2026-12-09",
+      "outcome": 0,
+      "recorded_utc": "2026-12-11T00:15:55.400249+00:00",
+      "source_sha256": "d255074e57ce7d285b6434efdc2b84d2259d63dc94d4287be4c187d7dbe29955",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "status": "resolved",
+      "threshold": "0.30",
+      "unit": "percentage_points",
+      "value": "0.14"
     }
   },
   "schema": "ust-promo-settlement-v1",
   "scores": {
     "C": {
-      "mean_brier": 0.1673469387755102,
-      "mean_log_loss_nats": 0.5211352673673586,
-      "paired_scored": 2,
+      "mean_brier": 0.17923132062742453,
+      "mean_log_loss_nats": 0.54685070975943,
+      "paired_scored": 4,
       "scores_by_case": {
         "ust-promo-v1-20261202-2y": {
           "brier": 0.23591836734693883,
@@ -99,14 +121,22 @@
         "ust-promo-v1-20261202-spread": {
           "brier": 0.09877551020408162,
           "log_loss_nats": 0.37729423114146804
+        },
+        "ust-promo-v1-20261209-2y": {
+          "brier": 0.25,
+          "log_loss_nats": 0.6931471805599453
+        },
+        "ust-promo-v1-20261209-spread": {
+          "brier": 0.1322314049586777,
+          "log_loss_nats": 0.45198512374305727
         }
       },
       "submitted": 4
     },
     "codex-work-session": {
-      "mean_brier": 0.18785000000000002,
-      "mean_log_loss_nats": 0.5644326659195653,
-      "paired_scored": 2,
+      "mean_brier": 0.19505,
+      "mean_log_loss_nats": 0.5800627551648988,
+      "paired_scored": 4,
       "scores_by_case": {
         "ust-promo-v1-20261202-2y": {
           "brier": 0.2601,
@@ -115,14 +145,22 @@
         "ust-promo-v1-20261202-spread": {
           "brier": 0.11560000000000002,
           "log_loss_nats": 0.41551544396166595
+        },
+        "ust-promo-v1-20261209-2y": {
+          "brier": 0.2601,
+          "log_loss_nats": 0.7133498878774648
+        },
+        "ust-promo-v1-20261209-spread": {
+          "brier": 0.1444,
+          "log_loss_nats": 0.4780358009429998
         }
       },
       "submitted": 4
     },
     "gemini-web-4-neon": {
-      "mean_brier": 0.17945,
-      "mean_log_loss_nats": 0.5468123735785353,
-      "paired_scored": 2,
+      "mean_brier": 0.19085,
+      "mean_log_loss_nats": 0.5712526089943838,
+      "paired_scored": 4,
       "scores_by_case": {
         "ust-promo-v1-20261202-2y": {
           "brier": 0.25,
@@ -131,14 +169,22 @@
         "ust-promo-v1-20261202-spread": {
           "brier": 0.10890000000000001,
           "log_loss_nats": 0.4004775665971254
+        },
+        "ust-promo-v1-20261209-2y": {
+          "brier": 0.2601,
+          "log_loss_nats": 0.7133498878774648
+        },
+        "ust-promo-v1-20261209-spread": {
+          "brier": 0.1444,
+          "log_loss_nats": 0.4780358009429998
         }
       },
       "submitted": 4
     },
     "groq": {
-      "mean_brier": 0.1673469387755102,
-      "mean_log_loss_nats": 0.5211352673673586,
-      "paired_scored": 2,
+      "mean_brier": 0.17923132062742453,
+      "mean_log_loss_nats": 0.54685070975943,
+      "paired_scored": 4,
       "scores_by_case": {
         "ust-promo-v1-20261202-2y": {
           "brier": 0.23591836734693883,
@@ -147,14 +193,22 @@
         "ust-promo-v1-20261202-spread": {
           "brier": 0.09877551020408162,
           "log_loss_nats": 0.37729423114146804
+        },
+        "ust-promo-v1-20261209-2y": {
+          "brier": 0.25,
+          "log_loss_nats": 0.6931471805599453
+        },
+        "ust-promo-v1-20261209-spread": {
+          "brier": 0.1322314049586777,
+          "log_loss_nats": 0.45198512374305727
         }
       },
       "submitted": 4
     },
     "openai": {
-      "mean_brier": 0.167346889796,
-      "mean_log_loss_nats": 0.5211351979230348,
-      "paired_scored": 2,
+      "mean_brier": 0.179231230022,
+      "mean_log_loss_nats": 0.546850532180166,
+      "paired_scored": 4,
       "scores_by_case": {
         "ust-promo-v1-20261202-2y": {
           "brier": 0.23591808979599999,
@@ -163,10 +217,18 @@
         "ust-promo-v1-20261202-spread": {
           "brier": 0.098775689796,
           "log_loss_nats": 0.37729464780822164
+        },
+        "ust-promo-v1-20261209-2y": {
+          "brier": 0.25,
+          "log_loss_nats": 0.6931471805599453
+        },
+        "ust-promo-v1-20261209-spread": {
+          "brier": 0.13223114049600002,
+          "log_loss_nats": 0.4519845523146492
         }
       },
       "submitted": 4
     }
   },
-  "status": "pending"
+  "status": "finished"
 }
