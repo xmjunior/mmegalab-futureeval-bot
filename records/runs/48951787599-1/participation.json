@@ -1,0 +1,1561 @@
+{
+  "observed_at": "2026-12-12T08:22:09.479763+00:00",
+  "account": {
+    "id": 313890,
+    "username": "megalab-mario-bot",
+    "is_bot": true,
+    "is_primary_bot": true,
+    "date_joined": "2026-11-24T12:35:27.315240Z"
+  },
+  "projects": {
+    "FutureEval": {
+      "own_filter_post_ids": [
+        46275,
+        46633,
+        46635,
+        46636,
+        46637,
+        46638,
+        46639,
+        46752,
+        46753,
+        46754,
+        46755,
+        46756,
+        46757,
+        46758,
+        46759,
+        46760,
+        46761,
+        46762,
+        46763,
+        46764
+      ],
+      "own_filter_post_total": 72,
+      "mismatching_post_ids": [],
+      "question_history_missing_count": 0,
+      "own_history_without_post": {},
+      "project": 33121,
+      "slug": "fall-futureeval-2026",
+      "canonical_slug": "fall-futureeval-2026",
+      "api_has_participated": true,
+      "dates": {
+        "start_date": "2026-09-28T00:00:00Z",
+        "close_date": "2027-03-05T00:00:00Z",
+        "forecasting_end_date": "2027-01-06T00:00:00Z"
+      },
+      "states": {
+        "open": 1,
+        "closed": 145,
+        "resolved": 104
+      },
+      "questions": 250,
+      "forecasted_questions": 72,
+      "forecast_events": 72,
+      "duplicate_questions": [],
+      "opportunities_overlapping_account_lifetime": 75,
+      "unanswered_current": 0,
+      "current_windows": [
+        {
+          "id": 47200,
+          "opens": "2026-12-12T06:00:00+00:00",
+          "closes": "2026-12-12T09:00:00+00:00",
+          "own_count": 1
+        }
+      ],
+      "next_visible_open": [],
+      "submitted": [
+        {
+          "id": 47200,
+          "post": 46946,
+          "state": "open",
+          "opens": "2026-12-12T06:00:00+00:00",
+          "closes": "2026-12-12T09:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-12T06:43:00.589334+00:00"
+          ]
+        },
+        {
+          "id": 47199,
+          "post": 46945,
+          "state": "closed",
+          "opens": "2026-12-12T00:00:00+00:00",
+          "closes": "2026-12-12T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-12T00:45:34.188314+00:00"
+          ]
+        },
+        {
+          "id": 47198,
+          "post": 46944,
+          "state": "closed",
+          "opens": "2026-12-11T21:00:00+00:00",
+          "closes": "2026-12-12T00:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-11T21:25:43.861529+00:00"
+          ]
+        },
+        {
+          "id": 47197,
+          "post": 46943,
+          "state": "closed",
+          "opens": "2026-12-11T18:00:00+00:00",
+          "closes": "2026-12-11T21:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-11T18:52:21.026250+00:00"
+          ]
+        },
+        {
+          "id": 47196,
+          "post": 46942,
+          "state": "closed",
+          "opens": "2026-12-11T06:00:00+00:00",
+          "closes": "2026-12-11T09:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-11T06:11:56.719803+00:00"
+          ]
+        },
+        {
+          "id": 47195,
+          "post": 46941,
+          "state": "closed",
+          "opens": "2026-12-11T03:00:00+00:00",
+          "closes": "2026-12-11T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-11T03:36:11.632139+00:00"
+          ]
+        },
+        {
+          "id": 47194,
+          "post": 46940,
+          "state": "closed",
+          "opens": "2026-12-10T18:00:00+00:00",
+          "closes": "2026-12-10T21:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-10T18:22:46.087180+00:00"
+          ]
+        },
+        {
+          "id": 47193,
+          "post": 46939,
+          "state": "closed",
+          "opens": "2026-12-10T15:00:00+00:00",
+          "closes": "2026-12-10T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-10T15:47:34.314291+00:00"
+          ]
+        },
+        {
+          "id": 47192,
+          "post": 46938,
+          "state": "closed",
+          "opens": "2026-12-10T12:00:00+00:00",
+          "closes": "2026-12-10T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-10T12:27:30.299521+00:00"
+          ]
+        },
+        {
+          "id": 47191,
+          "post": 46937,
+          "state": "closed",
+          "opens": "2026-12-10T09:00:00+00:00",
+          "closes": "2026-12-10T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-10T09:49:48.401131+00:00"
+          ]
+        },
+        {
+          "id": 47190,
+          "post": 46936,
+          "state": "closed",
+          "opens": "2026-12-10T03:00:00+00:00",
+          "closes": "2026-12-10T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-10T03:08:01.086954+00:00"
+          ]
+        },
+        {
+          "id": 47189,
+          "post": 46935,
+          "state": "closed",
+          "opens": "2026-12-10T00:00:00+00:00",
+          "closes": "2026-12-10T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-10T00:33:05.935991+00:00"
+          ]
+        },
+        {
+          "id": 47188,
+          "post": 46934,
+          "state": "closed",
+          "opens": "2026-12-09T15:00:00+00:00",
+          "closes": "2026-12-09T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-09T15:13:38.724283+00:00"
+          ]
+        },
+        {
+          "id": 47174,
+          "post": 46920,
+          "state": "closed",
+          "opens": "2026-12-04T14:00:00+00:00",
+          "closes": "2026-12-04T17:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T14:22:54.066157+00:00"
+          ]
+        },
+        {
+          "id": 47173,
+          "post": 46919,
+          "state": "closed",
+          "opens": "2026-12-04T14:00:00+00:00",
+          "closes": "2026-12-04T17:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T14:18:41.516617+00:00"
+          ]
+        },
+        {
+          "id": 47172,
+          "post": 46918,
+          "state": "closed",
+          "opens": "2026-12-04T12:30:00+00:00",
+          "closes": "2026-12-04T15:30:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T12:54:50.758499+00:00"
+          ]
+        },
+        {
+          "id": 47171,
+          "post": 46917,
+          "state": "closed",
+          "opens": "2026-12-04T12:30:00+00:00",
+          "closes": "2026-12-04T15:30:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T12:50:24.590273+00:00"
+          ]
+        },
+        {
+          "id": 47170,
+          "post": 46916,
+          "state": "closed",
+          "opens": "2026-12-04T11:00:00+00:00",
+          "closes": "2026-12-04T14:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T12:16:39.881700+00:00"
+          ]
+        },
+        {
+          "id": 47169,
+          "post": 46915,
+          "state": "closed",
+          "opens": "2026-12-04T11:00:00+00:00",
+          "closes": "2026-12-04T14:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T12:18:02.729601+00:00"
+          ]
+        },
+        {
+          "id": 47168,
+          "post": 46914,
+          "state": "closed",
+          "opens": "2026-12-04T10:00:00+00:00",
+          "closes": "2026-12-04T13:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T10:58:39.982247+00:00"
+          ]
+        },
+        {
+          "id": 47167,
+          "post": 46913,
+          "state": "closed",
+          "opens": "2026-12-04T09:30:00+00:00",
+          "closes": "2026-12-04T12:30:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T10:01:59.621615+00:00"
+          ]
+        },
+        {
+          "id": 47089,
+          "post": 46831,
+          "state": "closed",
+          "opens": "2026-12-09T09:00:00+00:00",
+          "closes": "2026-12-09T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-09T09:19:18.298194+00:00"
+          ]
+        },
+        {
+          "id": 47088,
+          "post": 46830,
+          "state": "closed",
+          "opens": "2026-12-09T06:00:00+00:00",
+          "closes": "2026-12-09T09:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-09T06:46:39.236689+00:00"
+          ]
+        },
+        {
+          "id": 47087,
+          "post": 46829,
+          "state": "closed",
+          "opens": "2026-12-09T03:00:00+00:00",
+          "closes": "2026-12-09T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-09T03:21:47.392744+00:00"
+          ]
+        },
+        {
+          "id": 47086,
+          "post": 46828,
+          "state": "closed",
+          "opens": "2026-12-09T00:00:00+00:00",
+          "closes": "2026-12-09T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-09T00:12:58.818059+00:00"
+          ]
+        },
+        {
+          "id": 47085,
+          "post": 46827,
+          "state": "closed",
+          "opens": "2026-12-08T21:00:00+00:00",
+          "closes": "2026-12-09T00:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-08T21:27:29.528076+00:00"
+          ]
+        },
+        {
+          "id": 47084,
+          "post": 46826,
+          "state": "closed",
+          "opens": "2026-12-08T15:00:00+00:00",
+          "closes": "2026-12-08T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-08T15:32:49.964755+00:00"
+          ]
+        },
+        {
+          "id": 47083,
+          "post": 46825,
+          "state": "closed",
+          "opens": "2026-12-08T12:00:00+00:00",
+          "closes": "2026-12-08T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-08T12:07:21.305817+00:00"
+          ]
+        },
+        {
+          "id": 47082,
+          "post": 46824,
+          "state": "closed",
+          "opens": "2026-12-07T18:00:00+00:00",
+          "closes": "2026-12-07T21:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-07T18:28:44.003462+00:00"
+          ]
+        },
+        {
+          "id": 47081,
+          "post": 46823,
+          "state": "closed",
+          "opens": "2026-12-07T00:00:00+00:00",
+          "closes": "2026-12-07T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-07T00:33:34.848245+00:00"
+          ]
+        },
+        {
+          "id": 47080,
+          "post": 46822,
+          "state": "closed",
+          "opens": "2026-12-06T12:00:00+00:00",
+          "closes": "2026-12-06T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-06T12:46:32.876763+00:00"
+          ]
+        },
+        {
+          "id": 47079,
+          "post": 46821,
+          "state": "closed",
+          "opens": "2026-12-06T09:00:00+00:00",
+          "closes": "2026-12-06T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-06T09:12:53.461988+00:00"
+          ]
+        },
+        {
+          "id": 47078,
+          "post": 46820,
+          "state": "closed",
+          "opens": "2026-12-05T12:00:00+00:00",
+          "closes": "2026-12-05T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-05T12:17:30.633530+00:00"
+          ]
+        },
+        {
+          "id": 47077,
+          "post": 46819,
+          "state": "closed",
+          "opens": "2026-12-05T09:00:00+00:00",
+          "closes": "2026-12-05T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-05T09:44:06.242227+00:00"
+          ]
+        },
+        {
+          "id": 47076,
+          "post": 46818,
+          "state": "closed",
+          "opens": "2026-12-05T03:00:00+00:00",
+          "closes": "2026-12-05T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-05T03:48:18.289856+00:00"
+          ]
+        },
+        {
+          "id": 47075,
+          "post": 46817,
+          "state": "closed",
+          "opens": "2026-12-04T12:00:00+00:00",
+          "closes": "2026-12-04T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T12:44:49.594009+00:00"
+          ]
+        },
+        {
+          "id": 47074,
+          "post": 46816,
+          "state": "closed",
+          "opens": "2026-12-04T03:00:00+00:00",
+          "closes": "2026-12-04T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T03:15:57.689476+00:00"
+          ]
+        },
+        {
+          "id": 47073,
+          "post": 46815,
+          "state": "closed",
+          "opens": "2026-12-04T00:00:00+00:00",
+          "closes": "2026-12-04T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T00:41:59.461737+00:00"
+          ]
+        },
+        {
+          "id": 47072,
+          "post": 46814,
+          "state": "resolved",
+          "opens": "2026-12-03T21:00:00+00:00",
+          "closes": "2026-12-04T00:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-03T21:18:36.308464+00:00"
+          ]
+        },
+        {
+          "id": 47071,
+          "post": 46813,
+          "state": "resolved",
+          "opens": "2026-12-02T18:00:00+00:00",
+          "closes": "2026-12-02T21:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-02T18:13:24.167482+00:00"
+          ]
+        },
+        {
+          "id": 47065,
+          "post": 46804,
+          "state": "resolved",
+          "opens": "2026-12-05T15:00:00+00:00",
+          "closes": "2026-12-05T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-05T15:41:44.001131+00:00"
+          ]
+        },
+        {
+          "id": 47064,
+          "post": 46803,
+          "state": "closed",
+          "opens": "2026-12-05T15:00:00+00:00",
+          "closes": "2026-12-05T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-05T15:40:07.883763+00:00"
+          ]
+        },
+        {
+          "id": 47063,
+          "post": 46802,
+          "state": "closed",
+          "opens": "2026-12-04T15:00:00+00:00",
+          "closes": "2026-12-04T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-04T15:08:53.742038+00:00"
+          ]
+        },
+        {
+          "id": 47030,
+          "post": 46773,
+          "state": "closed",
+          "opens": "2026-11-30T15:00:00+00:00",
+          "closes": "2026-11-30T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T15:32:24.127665+00:00"
+          ]
+        },
+        {
+          "id": 47029,
+          "post": 46772,
+          "state": "closed",
+          "opens": "2026-11-30T15:00:00+00:00",
+          "closes": "2026-11-30T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T15:31:01.256063+00:00"
+          ]
+        },
+        {
+          "id": 47028,
+          "post": 46771,
+          "state": "closed",
+          "opens": "2026-11-29T15:00:00+00:00",
+          "closes": "2026-11-29T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T15:45:53.603740+00:00"
+          ]
+        },
+        {
+          "id": 47027,
+          "post": 46770,
+          "state": "resolved",
+          "opens": "2026-11-28T15:00:00+00:00",
+          "closes": "2026-11-28T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-28T15:16:07.813147+00:00"
+          ]
+        },
+        {
+          "id": 47026,
+          "post": 46769,
+          "state": "resolved",
+          "opens": "2026-12-02T09:00:00+00:00",
+          "closes": "2026-12-02T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-02T09:48:41.639064+00:00"
+          ]
+        },
+        {
+          "id": 47025,
+          "post": 46768,
+          "state": "closed",
+          "opens": "2026-12-02T06:00:00+00:00",
+          "closes": "2026-12-02T09:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-02T06:22:03.748659+00:00"
+          ]
+        },
+        {
+          "id": 47024,
+          "post": 46767,
+          "state": "closed",
+          "opens": "2026-12-01T09:00:00+00:00",
+          "closes": "2026-12-01T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-01T09:13:02.024085+00:00"
+          ]
+        },
+        {
+          "id": 47023,
+          "post": 46766,
+          "state": "closed",
+          "opens": "2026-12-01T03:00:00+00:00",
+          "closes": "2026-12-01T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-01T03:19:32.424928+00:00"
+          ]
+        },
+        {
+          "id": 47022,
+          "post": 46765,
+          "state": "closed",
+          "opens": "2026-11-30T09:00:00+00:00",
+          "closes": "2026-11-30T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T09:31:50.988519+00:00"
+          ]
+        },
+        {
+          "id": 47021,
+          "post": 46764,
+          "state": "closed",
+          "opens": "2026-11-30T03:00:00+00:00",
+          "closes": "2026-11-30T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-30T03:36:39.232433+00:00"
+          ]
+        },
+        {
+          "id": 47020,
+          "post": 46763,
+          "state": "closed",
+          "opens": "2026-11-29T18:00:00+00:00",
+          "closes": "2026-11-29T21:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T18:21:31.546453+00:00"
+          ]
+        },
+        {
+          "id": 47019,
+          "post": 46762,
+          "state": "closed",
+          "opens": "2026-11-29T06:00:00+00:00",
+          "closes": "2026-11-29T09:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T06:29:23.593256+00:00"
+          ]
+        },
+        {
+          "id": 47018,
+          "post": 46761,
+          "state": "closed",
+          "opens": "2026-11-29T03:00:00+00:00",
+          "closes": "2026-11-29T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T03:06:00.307996+00:00"
+          ]
+        },
+        {
+          "id": 47017,
+          "post": 46760,
+          "state": "closed",
+          "opens": "2026-11-29T00:00:00+00:00",
+          "closes": "2026-11-29T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-29T00:34:27.779254+00:00"
+          ]
+        },
+        {
+          "id": 47016,
+          "post": 46759,
+          "state": "closed",
+          "opens": "2026-11-28T12:00:00+00:00",
+          "closes": "2026-11-28T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-28T12:08:58.385634+00:00"
+          ]
+        },
+        {
+          "id": 47015,
+          "post": 46758,
+          "state": "closed",
+          "opens": "2026-11-27T12:00:00+00:00",
+          "closes": "2026-11-27T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-27T12:12:47.123937+00:00"
+          ]
+        },
+        {
+          "id": 47014,
+          "post": 46757,
+          "state": "closed",
+          "opens": "2026-11-27T09:00:00+00:00",
+          "closes": "2026-11-27T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-27T09:41:42.278525+00:00"
+          ]
+        },
+        {
+          "id": 47013,
+          "post": 46756,
+          "state": "closed",
+          "opens": "2026-11-27T00:00:00+00:00",
+          "closes": "2026-11-27T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-27T00:22:25.628148+00:00"
+          ]
+        },
+        {
+          "id": 47012,
+          "post": 46755,
+          "state": "closed",
+          "opens": "2026-11-26T15:00:00+00:00",
+          "closes": "2026-11-26T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-26T15:06:51.052677+00:00"
+          ]
+        },
+        {
+          "id": 47011,
+          "post": 46754,
+          "state": "closed",
+          "opens": "2026-11-26T12:00:00+00:00",
+          "closes": "2026-11-26T15:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-26T13:25:30.507058+00:00"
+          ]
+        },
+        {
+          "id": 47010,
+          "post": 46753,
+          "state": "resolved",
+          "opens": "2026-11-26T03:00:00+00:00",
+          "closes": "2026-11-26T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-26T03:14:40.813928+00:00"
+          ]
+        },
+        {
+          "id": 47009,
+          "post": 46752,
+          "state": "resolved",
+          "opens": "2026-11-25T21:00:00+00:00",
+          "closes": "2026-11-26T00:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T22:08:50.608405+00:00"
+          ]
+        },
+        {
+          "id": 46899,
+          "post": 46639,
+          "state": "closed",
+          "opens": "2026-11-25T09:00:00+00:00",
+          "closes": "2026-11-25T12:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T09:05:42.227492+00:00"
+          ]
+        },
+        {
+          "id": 46898,
+          "post": 46638,
+          "state": "closed",
+          "opens": "2026-11-25T06:00:00+00:00",
+          "closes": "2026-11-25T09:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T06:32:57.173364+00:00"
+          ]
+        },
+        {
+          "id": 46897,
+          "post": 46637,
+          "state": "closed",
+          "opens": "2026-11-25T03:00:00+00:00",
+          "closes": "2026-11-25T06:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T03:05:31.293305+00:00"
+          ]
+        },
+        {
+          "id": 46896,
+          "post": 46636,
+          "state": "closed",
+          "opens": "2026-11-25T00:00:00+00:00",
+          "closes": "2026-11-25T03:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-25T00:34:02.628066+00:00"
+          ]
+        },
+        {
+          "id": 46895,
+          "post": 46635,
+          "state": "closed",
+          "opens": "2026-11-24T21:00:00+00:00",
+          "closes": "2026-11-25T00:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-24T23:11:00.832892+00:00"
+          ]
+        },
+        {
+          "id": 46893,
+          "post": 46633,
+          "state": "closed",
+          "opens": "2026-11-24T15:00:00+00:00",
+          "closes": "2026-11-24T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-11-24T17:45:55.946887+00:00"
+          ]
+        },
+        {
+          "id": 46505,
+          "post": 46275,
+          "state": "closed",
+          "opens": "2026-12-02T15:00:00+00:00",
+          "closes": "2026-12-02T18:00:00+00:00",
+          "own_count": 1,
+          "own_times": [
+            "2026-12-02T15:41:47.707693+00:00"
+          ]
+        }
+      ],
+      "comments": [
+        {
+          "id": 1358345,
+          "created_at": "2026-11-24T17:46:00.631149+00:00",
+          "post": 46633,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1360290,
+          "created_at": "2026-11-24T23:11:00.864506+00:00",
+          "post": 46635,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1360707,
+          "created_at": "2026-11-25T00:34:02.653939+00:00",
+          "post": 46636,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1361015,
+          "created_at": "2026-11-25T03:05:31.319324+00:00",
+          "post": 46637,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1361948,
+          "created_at": "2026-11-25T06:32:57.199835+00:00",
+          "post": 46638,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1362291,
+          "created_at": "2026-11-25T09:05:42.251717+00:00",
+          "post": 46639,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1428119,
+          "created_at": "2026-12-04T10:01:59.669157+00:00",
+          "post": 46913,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1428744,
+          "created_at": "2026-12-04T10:58:40.011541+00:00",
+          "post": 46914,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1430249,
+          "created_at": "2026-12-04T12:18:02.763667+00:00",
+          "post": 46915,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1430236,
+          "created_at": "2026-12-04T12:16:39.937520+00:00",
+          "post": 46916,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1431300,
+          "created_at": "2026-12-04T12:50:24.617948+00:00",
+          "post": 46917,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1431390,
+          "created_at": "2026-12-04T12:54:50.781818+00:00",
+          "post": 46918,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1432495,
+          "created_at": "2026-12-04T14:18:41.544236+00:00",
+          "post": 46919,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1432699,
+          "created_at": "2026-12-04T14:22:54.102474+00:00",
+          "post": 46920,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1454364,
+          "created_at": "2026-12-09T15:13:38.756279+00:00",
+          "post": 46934,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1455781,
+          "created_at": "2026-12-10T00:33:05.993152+00:00",
+          "post": 46935,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1456245,
+          "created_at": "2026-12-10T03:08:01.110741+00:00",
+          "post": 46936,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1457653,
+          "created_at": "2026-12-10T09:49:48.544246+00:00",
+          "post": 46937,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1458197,
+          "created_at": "2026-12-10T12:27:30.353090+00:00",
+          "post": 46938,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1459076,
+          "created_at": "2026-12-10T15:47:34.345519+00:00",
+          "post": 46939,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1459778,
+          "created_at": "2026-12-10T18:22:46.113876+00:00",
+          "post": 46940,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1461831,
+          "created_at": "2026-12-11T03:36:11.654411+00:00",
+          "post": 46941,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1462292,
+          "created_at": "2026-12-11T06:11:56.750644+00:00",
+          "post": 46942,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1463803,
+          "created_at": "2026-12-11T18:52:21.076485+00:00",
+          "post": 46943,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1464466,
+          "created_at": "2026-12-11T21:25:43.889355+00:00",
+          "post": 46944,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1465282,
+          "created_at": "2026-12-12T00:45:34.235287+00:00",
+          "post": 46945,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1466099,
+          "created_at": "2026-12-12T06:43:00.614273+00:00",
+          "post": 46946,
+          "author_id": 313890,
+          "is_private": true,
+          "included_forecast": true
+        },
+        {
+          "id": 1364042,
+          "created_at": "2026-11-25T22:08:50.643406+00:00",
+          "post": 46752,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1364515,
+          "created_at": "2026-11-26T03:14:40.840451+00:00",
+          "post": 46753,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1365446,
+          "created_at": "2026-11-26T13:25:30.554716+00:00",
+          "post": 46754,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1365653,
+          "created_at": "2026-11-26T15:06:51.074070+00:00",
+          "post": 46755,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1367979,
+          "created_at": "2026-11-27T00:22:25.650246+00:00",
+          "post": 46756,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1368936,
+          "created_at": "2026-11-27T09:41:42.301099+00:00",
+          "post": 46757,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1369301,
+          "created_at": "2026-11-27T12:12:47.149680+00:00",
+          "post": 46758,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1370344,
+          "created_at": "2026-11-28T12:08:58.516523+00:00",
+          "post": 46759,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1373077,
+          "created_at": "2026-11-29T00:34:27.834886+00:00",
+          "post": 46760,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1373489,
+          "created_at": "2026-11-29T03:06:00.338244+00:00",
+          "post": 46761,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1374459,
+          "created_at": "2026-11-29T06:29:23.637548+00:00",
+          "post": 46762,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1375961,
+          "created_at": "2026-11-29T18:21:31.569398+00:00",
+          "post": 46763,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1377270,
+          "created_at": "2026-11-30T03:36:39.261186+00:00",
+          "post": 46764,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1378211,
+          "created_at": "2026-11-30T09:31:51.056721+00:00",
+          "post": 46765,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1399146,
+          "created_at": "2026-12-01T03:19:32.466296+00:00",
+          "post": 46766,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1404932,
+          "created_at": "2026-12-01T09:13:02.067957+00:00",
+          "post": 46767,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1417657,
+          "created_at": "2026-12-02T06:22:03.798993+00:00",
+          "post": 46768,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1419047,
+          "created_at": "2026-12-02T09:48:41.669200+00:00",
+          "post": 46769,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1371157,
+          "created_at": "2026-11-28T15:16:07.870707+00:00",
+          "post": 46770,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1375384,
+          "created_at": "2026-11-29T15:45:53.649344+00:00",
+          "post": 46771,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1379598,
+          "created_at": "2026-11-30T15:31:01.282658+00:00",
+          "post": 46772,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1379607,
+          "created_at": "2026-11-30T15:32:24.182615+00:00",
+          "post": 46773,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1420397,
+          "created_at": "2026-12-02T15:41:47.743659+00:00",
+          "post": 46275,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1433216,
+          "created_at": "2026-12-04T15:08:53.774449+00:00",
+          "post": 46802,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1440021,
+          "created_at": "2026-12-05T15:40:07.907984+00:00",
+          "post": 46803,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1440028,
+          "created_at": "2026-12-05T15:41:44.025675+00:00",
+          "post": 46804,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1420898,
+          "created_at": "2026-12-02T18:13:24.190744+00:00",
+          "post": 46813,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1425332,
+          "created_at": "2026-12-03T21:18:36.336124+00:00",
+          "post": 46814,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1426291,
+          "created_at": "2026-12-04T00:41:59.495094+00:00",
+          "post": 46815,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1426911,
+          "created_at": "2026-12-04T03:15:57.722802+00:00",
+          "post": 46816,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1431003,
+          "created_at": "2026-12-04T12:44:49.616929+00:00",
+          "post": 46817,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1436596,
+          "created_at": "2026-12-05T03:48:18.324079+00:00",
+          "post": 46818,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1437901,
+          "created_at": "2026-12-05T09:44:06.262340+00:00",
+          "post": 46819,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1438522,
+          "created_at": "2026-12-05T12:17:30.660022+00:00",
+          "post": 46820,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1442110,
+          "created_at": "2026-12-06T09:12:53.491892+00:00",
+          "post": 46821,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1443253,
+          "created_at": "2026-12-06T12:46:32.907014+00:00",
+          "post": 46822,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1445926,
+          "created_at": "2026-12-07T00:33:34.884428+00:00",
+          "post": 46823,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1447330,
+          "created_at": "2026-12-07T18:28:44.033045+00:00",
+          "post": 46824,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1448317,
+          "created_at": "2026-12-08T12:07:21.362112+00:00",
+          "post": 46825,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1449327,
+          "created_at": "2026-12-08T15:32:50.009644+00:00",
+          "post": 46826,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1450830,
+          "created_at": "2026-12-08T21:27:29.578294+00:00",
+          "post": 46827,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1451339,
+          "created_at": "2026-12-09T00:12:58.861415+00:00",
+          "post": 46828,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1452135,
+          "created_at": "2026-12-09T03:21:47.434934+00:00",
+          "post": 46829,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1453030,
+          "created_at": "2026-12-09T06:46:39.286137+00:00",
+          "post": 46830,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        },
+        {
+          "id": 1453562,
+          "created_at": "2026-12-09T09:19:18.346124+00:00",
+          "post": 46831,
+          "author_id": 313890,
+          "is_private": false,
+          "included_forecast": true
+        }
+      ],
+      "leaderboards": [
+        {
+          "leaderboard": 991,
+          "score_type": "spot_peer_tournament",
+          "ranked_entries": 957,
+          "coverage_max": 103,
+          "self_entry_key": "userEntry",
+          "matched_entries_by_own_user_id": 1,
+          "officially_finalized": false,
+          "own_entry": {
+            "rank": 736,
+            "score": -711.9640180251804,
+            "coverage": 7,
+            "exclusion_status": 0,
+            "prize": 0,
+            "percent_prize": 0
+          }
+        }
+      ]
+    },
+    "MiniBench": {
+      "own_filter_post_ids": [],
+      "own_filter_post_total": 0,
+      "mismatching_post_ids": [],
+      "question_history_missing_count": 0,
+      "own_history_without_post": {},
+      "project": 33228,
+      "slug": "minibench",
+      "canonical_slug": "minibench",
+      "api_has_participated": false,
+      "dates": {
+        "start_date": "2026-12-14T00:00:00Z",
+        "close_date": "2027-01-01T00:00:00Z",
+        "forecasting_end_date": "2026-12-16T23:11:45Z"
+      },
+      "states": {},
+      "questions": 0,
+      "forecasted_questions": 0,
+      "forecast_events": 0,
+      "duplicate_questions": [],
+      "opportunities_overlapping_account_lifetime": 0,
+      "unanswered_current": 0,
+      "current_windows": [],
+      "next_visible_open": [],
+      "submitted": [],
+      "comments": [],
+      "leaderboards": [
+        {
+          "leaderboard": 1108,
+          "score_type": "spot_peer_tournament",
+          "ranked_entries": 0,
+          "coverage_max": 0,
+          "self_entry_key": null,
+          "matched_entries_by_own_user_id": 0,
+          "officially_finalized": false,
+          "own_entry": null
+        }
+      ]
+    },
+    "MarketPulse": {
+      "own_filter_post_ids": [
+        46010
+      ],
+      "own_filter_post_total": 1,
+      "mismatching_post_ids": [],
+      "question_history_missing_count": 0,
+      "own_history_without_post": {},
+      "project": 33131,
+      "slug": "market-pulse-26q4",
+      "canonical_slug": "market-pulse-26q4",
+      "api_has_participated": true,
+      "dates": {
+        "start_date": "2026-10-07T17:00:00Z",
+        "close_date": "2027-01-06T18:00:00Z",
+        "forecasting_end_date": "2026-12-31T00:00:00Z"
+      },
+      "states": {
+        "resolved": 53,
+        "upcoming": 8,
+        "closed": 8
+      },
+      "questions": 69,
+      "forecasted_questions": 1,
+      "forecast_events": 2,
+      "duplicate_questions": [
+        47055
+      ],
+      "opportunities_overlapping_account_lifetime": 8,
+      "unanswered_current": 0,
+      "current_windows": [],
+      "next_visible_open": [
+        "2026-12-14T16:00:00+00:00"
+      ],
+      "submitted": [
+        {
+          "id": 47055,
+          "post": 46010,
+          "state": "closed",
+          "opens": "2026-11-30T16:00:00+00:00",
+          "closes": "2026-12-07T04:00:00+00:00",
+          "own_count": 2,
+          "own_times": [
+            "2026-11-30T20:30:34.638054+00:00",
+            "2026-12-02T20:46:11.730976+00:00"
+          ]
+        }
+      ],
+      "comments": [],
+      "leaderboards": [
+        {
+          "leaderboard": 1004,
+          "score_type": "spot_peer_tournament",
+          "ranked_entries": 327,
+          "coverage_max": 51,
+          "self_entry_key": null,
+          "matched_entries_by_own_user_id": 0,
+          "officially_finalized": false,
+          "own_entry": null
+        }
+      ]
+    }
+  }
+}
