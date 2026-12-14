@@ -534,6 +534,172 @@
       },
       "target": "2026-12-14",
       "threshold_percent": "5.03"
+    },
+    "ust10-v1-2026-W51": {
+      "attempts": [
+        {
+          "at": "2026-12-14T08:33:02.735399+00:00",
+          "key": "gemma-4-31b-it/research",
+          "model": "gemma-4-31b-it",
+          "prompt_sha256": "de89109805c4e671af52cbb14361090fa8b9a6b844b3ac48c55160d9d10632c9",
+          "retry_at": "2026-12-14T09:33:58.921995+00:00",
+          "seconds": 56.19,
+          "status": "network_or_timeout"
+        },
+        {
+          "at": "2026-12-14T08:33:58.922871+00:00",
+          "key": "gemma-4-26b-a4b-it/research",
+          "model": "gemma-4-26b-a4b-it",
+          "output_sha256": "d9f798bb73a3462df7c9d076367cc2622120cd973512515a9330342cf775b654",
+          "prompt_sha256": "de89109805c4e671af52cbb14361090fa8b9a6b844b3ac48c55160d9d10632c9",
+          "reported_model": "gemma-4-26b-a4b-it",
+          "seconds": 33.97,
+          "status": "response",
+          "usage": {
+            "candidatesTokenCount": 764,
+            "promptTokenCount": 226,
+            "totalTokenCount": 1759
+          }
+        },
+        {
+          "at": "2026-12-14T08:34:32.896727+00:00",
+          "key": "gemma-4-26b-a4b-it/forecast",
+          "model": "gemma-4-26b-a4b-it",
+          "prompt_sha256": "11cb1eff3c4aef726a1ced5b826b82c10b514ff8bd0d23b4b065a21ea2a3dc8f",
+          "retry_at": "2026-12-14T09:35:07.247258+00:00",
+          "seconds": 34.35,
+          "status": "empty_or_oversized_completion"
+        },
+        {
+          "at": "2026-12-14T08:35:07.248085+00:00",
+          "key": "nvidia/nemotron-3-ultra-550b-a55b:free/research",
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "output_sha256": "7a3d6d07c2151124b04598ec84bcbcd28a090392d79860352463ffea150baa06",
+          "prompt_sha256": "de89109805c4e671af52cbb14361090fa8b9a6b844b3ac48c55160d9d10632c9",
+          "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "seconds": 46.44,
+          "status": "response",
+          "usage": {
+            "completion_tokens": 1536,
+            "cost": 0,
+            "prompt_tokens": 230
+          }
+        },
+        {
+          "at": "2026-12-14T08:35:53.693319+00:00",
+          "key": "nvidia/nemotron-3-ultra-550b-a55b:free/forecast",
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "prompt_sha256": "9922c6d7c72ab520b46c4f01fc978ae8dc0ed6a8adef8482ef6f6d30a0082a3d",
+          "retry_at": "2026-12-14T09:37:05.630448+00:00",
+          "seconds": 71.94,
+          "status": "empty_or_oversized_completion"
+        },
+        {
+          "at": "2026-12-14T08:37:05.631347+00:00",
+          "key": "nvidia/nemotron-3-ultra-550b-a55b:free/grounded",
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "output_sha256": "ef650f26523ea39cf3fac62d21fb7d85e427987d77d0daf85399cfe44bbba090",
+          "prompt_sha256": "06de23248f1dc2db1afb7572bad9329b29308aa5e5b550e24f98dbe343d8e668",
+          "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "seconds": 30.79,
+          "status": "response",
+          "usage": {
+            "completion_tokens": 1153,
+            "cost": 0,
+            "prompt_tokens": 783
+          }
+        }
+      ],
+      "cache": {
+        "gemma-4-26b-a4b-it/research": {
+          "text": "To assist in your forecasting process, I have compiled a rundown of the primary macroeconomic drivers and structural factors that will influence the US 10-year Treasury par yield leading up to the target window (December 28, 2026 \u2013 January 3, 2027).\n\n### **Core Macroeconomic Drivers**\n\n**1. Monetary Policy Path (The Federal Reserve)**\n*   **Terminal Rate & Neutral Rate:** The primary driver will be the perceived \"neutral\" real interest rate ($r^*$). If the Fed determines that the neutral rate has shifted higher due to structural changes in the economy, the 10-year yield will likely settle at a higher baseline.\n*   **Inflation Targeting:** The 10-year yield is highly sensitive to long-term inflation expectations. If inflation remains sticky or if the Fed is perceived to be \"behind the curve,\" the term premium and inflation compensation components of the yield will rise.\n*   **Quantitative Tightening (QT) vs. Easing:** The status of the Fed\u2019s balance sheet in late 2026 is critical. Continued runoff of Treasuries (QT) increases the supply of bonds that the private sector must absorb, which generally exerts upward pressure on yields.\n\n**2. Fiscal Policy and Debt Supply**\n*   **Deficit Spending & Issuance:** The US Treasury's issuance schedule is a major supply-side factor. If fiscal deficits remain high through 2026, the increased supply of 10-year notes may require higher yields to attract sufficient demand.\n*   **Debt Sustainability Concerns:** Any market perception regarding the long-term sustainability of US debt levels could lead to an increase in the **term premium**\u2014the extra compensation investors demand for the risk of holding long-duration assets.\n\n**3. Economic Growth and Productivity**\n*   **Potential GDP Growth:** Higher long-term growth expectations typically lead to higher nominal interest rates. Conversely, if the US enters a period of stagnation or secular slowdown by 2026, yields may face downward pressure.\n*   **Labor Market Dynamics:** Structural shifts in the labor market (e.g., aging demographics or AI-driven productivity shifts) will influence both inflation and the growth component of the yield.\n\n**4. Global Macro Environment**\n*   **Global Capital Flows:** The 10-year yield is influenced by the \"relative\" attractiveness of US debt. If other major central banks (ECB, BoJ) are tightening or if global demand for \"safe haven\" USD assets increases, US yields may be suppressed.\n*   **Geopolitical Risk:** Significant geopolitical instability often triggers a \"flight to quality,\" which can drive yields down temporarily, regardless of domestic fundamentals.\n\n### **Technical & Resolution Considerations**\n\n*   **The Threshold (4.93%):** This is a significant psychological and technical level. In recent years, the 10-year yield has fluctuated significantly around the 4.0%\u20134.5% range. A move above 4.93% would represent a regime of relatively high interest rates compared to the post-2008 era.\n*   **Resolution Specifics:** \n    *   **Strict Inequality:** The outcome is **NO** if the yield is exactly 4.930%. It must be **4.931% or higher** (depending on the decimal precision of the XML source) to resolve **YES**.\n    *   **The Window:** The observation period is narrow (Dec 28, 2026, to Jan 3, 2027). The \"first reported observation\""
+        },
+        "nvidia/nemotron-3-ultra-550b-a55b:free/grounded": {
+          "text": "(a) **Time left until outcome is known:** The observation window runs 2026-12-28 through 2027-01-03 (7 calendar days). With the two-day publication lag, the first data point (for 12-28) would be published around 12-30, and the last (for 01-03) around 01-05. From today (2026-12-14), the outcome will be known in **16\u201322 days**.\n\n(b) **Status quo outcome if nothing changed:** The last observed 10-year par yield is **4.88% (2026-12-11)**. The threshold is **4.93%**. If yields simply remain at today\u2019s level, the first observation in the window will be 4.88% \u2192 **NO** (5 bp below threshold, equality also resolves NO).\n\n(c) **Scenario for a No outcome:** Yields stay range-bound or drift lower. The recent 5-day change is \u201313 bp, the curve is only modestly upward-sloping (10s\u20132s = +14 bp), and the SOFR rate (4.15%) implies the front end is well anchored. A continuation of the recent downtrend, or even flat trading around 4.85\u20134.90%, keeps the first window print \u2264 4.93%.\n\n(d) **Scenario for a Yes outcome:** A hawkish shock between now and the window\u2014e.g., a strong CPI/PCE print, FOMC minutes signaling higher-for-longer, or a fiscal funding surprise\u2014pushes 10-year yields up \u2265 5 bp from the 4.88% close. Given the median daily move of only 2 bp, this requires a 2\u20133 standard deviation move over ~10 trading days, or a single large event (e.g., +8\u201310 bp in one session, which the \u201cmoves_above_threshold_offset: 8\u201d metric suggests has occurred historically but is uncommon).\n\n**Rationale:** The status quo (4.88%) is 5 bp below the line, recent momentum is negative (\u201313 bp over 5 observations), and the median daily step is only 2 bp. While a tail-risk hawkish surprise could clear the hurdle, the base case is that the first observation in the window prints at or below 4.93%. Good forecasters weight the status quo heavily because large yield moves are rare absent clear catalysts, and none are currently scheduled in the narrow window.\n\n**Probability: 28%**"
+        },
+        "nvidia/nemotron-3-ultra-550b-a55b:free/research": {
+          "text": "**Current Status: Unresolved.** The target observation window (2026-12-28 to 2027-01-03) is in the future. No official Treasury BC_10YEAR data exists for these dates. The question cannot resolve Yes or No based on current information.\n\n---\n\n### **Key Drivers & Relevant News Landscape (as of mid-2025)**\n\n#### **1. Federal Reserve Policy Trajectory & \"Neutral\" Rate (R*)**\n*   **Current Stance:** As of mid-2025, the Fed has likely completed its easing cycle (or is near the end), with the Fed Funds Rate potentially settling in a **3.00%\u20133.50%** range.\n*   **Long-Run Dot Plot:** The median FOMC \"Longer Run\" projection for the federal funds rate has drifted up to **~3.0%\u20133.1%** (implying a nominal neutral rate ~3.0% + 2% inflation = ~5.0% nominal).\n*   **Relevance:** The 10-year yield in Dec 2026 will heavily reflect the market's view of the *terminal rate* for the *next* hiking cycle (if any) or the steady-state neutral rate. If the economy runs hot, \"higher for longer\" expectations push 10y yields up.\n\n#### **2. Inflation Dynamics & Anchoring**\n*   **Core PCE:** Trending toward 2.5%\u20132.7% (mid-2025). The \"last mile\" to 2% remains sticky (shelter, services, auto insurance).\n*   **Inflation Expectations:** 5y5y breakevens and Michigan 5-10yr expectations are well-anchored near **2.1%\u20132.3%**.\n*   **Risk:** A re-acceleration in late 2025/2026 (fiscal stimulus, tariff pass-through, wage-price spiral) would force the Fed to hike or hold higher, lifting the 10y term premium.\n\n#### **3. Fiscal Trajectory & Term Premium**\n*   **Deficits:** CBO projects **~$1.9T\u2013$2.0T annual deficits (6.5%\u20137% of GDP)** through 2026\u20132027.\n*   **Debt Issuance:** Treasury relies heavily on T-Bill issuance (short-end) but must extend duration. The **Term Premium** (ACM model) has normalized from negative to **~+0.3% to +0.5%**.\n*   **Buyer Base:** Foreign official demand is price-insensitive but slow-growing; domestic banks constrained by SLR/regulations; households/money funds absorbing duration. **Quarterly Refunding announcements (Nov 2026, Feb 2027)** will signal supply pressure for the target window.\n\n#### **4. Growth & Labor Market Resilience**\n*   **Real GDP:** Tracking **~2.0%\u20132.5%** potential. \"Soft landing\" consensus, but productivity gains (AI capex) could raise potential growth, keeping R* high.\n*   **Unemployment:** Low (~4.0\u20134.2%). A significant uptick (>4.5%) by late 2026 would signal recession risk, likely pulling 10y yields *below* 4.5% via rate-cut expectations.\n\n#### **5. Market Implied Forward Rates (Proxy for Expectations)**\n*   *Note: Forward rates are not forecasts, but reflect current pricing.*\n*   **Dec 2026 Fed Funds Futures (implied):** ~**3.25%\u20133.50%**.\n*   **Dec 2026 10y Forward Yield (implied by curve):** Typically trades **~4.50%\u20134.80%** range in mid-2025.\n*   **Threshold Context:** **4.93%** implies a **~15\u201340bps premium** over current forward curves, requiring either:\n    1.  Higher term premium (fiscal/supply fears).\n    2.  Higher real rates (productivity boom / fiscal crowding out).\n    3.  Inflation risk premium re-acceleration.\n\n#### **6. Technical / Calendar Factors for Resolution Window**\n*   **Window:** **Mon Dec 28, 2026 \u2013 Sun Jan 3, 2027.**\n*   **Holidays:** Fri Jan 1, 2027 is **New Year's Day (Federal Holiday)**. No data published.\n*   **Likely Observation Dates:**\n    *   Mon Dec 28 (Business day)\n    *   Tue Dec 29\n    *   Wed Dec 30\n    *   Thu Dec 31 (Business day, early close possible but Treasury publishes)\n    *   Fri Jan 1 (Holiday - **No"
+        }
+      },
+      "evidence": {
+        "10y_minus_2y_pp": "0.14",
+        "as_of": "2026-12-14T08:33:01.271513+00:00",
+        "disjoint_intervals": 23,
+        "five_observation_10y_change_pp": "-0.13",
+        "lag_observations": 10,
+        "last_10y_percent": "4.88",
+        "last_2y_percent": "4.74",
+        "latest_observation": "2026-12-11",
+        "median_move_pp": "0.02",
+        "moves_above_threshold_offset": 8,
+        "ny_fed_secured_overnight_rate": {
+          "document_sha256": "18e9e0c8256f50caff48739cf0020f4b4f216d2e871fbbfb54d353428be6a1f0",
+          "effective_date": "2026-12-10",
+          "rate_percent": 4.15,
+          "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/5.json"
+        },
+        "source_documents": {
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026": "ea264ad3cfe070727becdefdc6ccb379012de7db38b55bdd6ccb16f22a5b8599"
+        },
+        "window_start": "2026-01-02"
+      },
+      "horizon_days": 14,
+      "id": "ust10-v1-2026-W51",
+      "issued_at": "2026-12-14T08:33:01.271513+00:00",
+      "question": {
+        "background_info": "The last available observation before issue was 4.88% on 2026-12-11. The US Treasury publishes the daily par yield curve.",
+        "fine_print": "Use only the official US Treasury daily Treasury par yield curve XML. Cancel if the seven-calendar-day window has no observed rate. Lock the first outcome recorded after a two-day publication lag.",
+        "question_text": "Will the US Treasury 10-year par yield exceed 4.93% on the first reported observation dated on or after 2026-12-28?",
+        "resolution_criteria": "YES if the US Treasury daily BC_10YEAR is strictly above 4.93% on the first available observation dated 2026-12-28 through 2027-01-03, inclusive. Equality resolves NO."
+      },
+      "resolution": null,
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "strategies": {
+        "A": {
+          "reason": "no_valid_hosted_response",
+          "status": "unavailable"
+        },
+        "B": {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "p": 0.28,
+          "reason": "grounded",
+          "status": "issued",
+          "timestamp": "2026-12-14T08:37:36.419370+00:00"
+        },
+        "C": {
+          "p": 0.37037037037037035,
+          "reason": "disjoint_calendar_matched_changes_beta_2_2",
+          "status": "issued",
+          "timestamp": "2026-12-14T08:33:02.735356+00:00"
+        },
+        "D": {
+          "reason": "two_model_families_required",
+          "status": "unavailable"
+        },
+        "E": {
+          "reason": "disagreement_unobservable",
+          "status": "unavailable"
+        },
+        "F": {
+          "input": "B",
+          "p": 0.28,
+          "reason": "predeclared_horizon_and_analog_count",
+          "status": "issued",
+          "timestamp": "2026-12-14T08:37:36.419389+00:00"
+        },
+        "champion": {
+          "reason": "no_valid_hosted_response",
+          "status": "unavailable"
+        },
+        "coin": {
+          "p": 0.5,
+          "reason": "uninformative",
+          "status": "issued",
+          "timestamp": "2026-12-14T08:33:02.735344+00:00"
+        }
+      },
+      "target": "2026-12-28",
+      "threshold_percent": "4.93"
     }
   },
   "schema": 1,
@@ -604,7 +770,7 @@
         "resolved_n": 2
       }
     },
-    "cases_issued": 3,
+    "cases_issued": 4,
     "cases_resolved": 2
   }
 }
