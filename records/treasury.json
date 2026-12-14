@@ -608,6 +608,15 @@
             "cost": 0,
             "prompt_tokens": 783
           }
+        },
+        {
+          "at": "2026-12-14T20:24:15.598133+00:00",
+          "key": "gemma-4-31b-it/research",
+          "model": "gemma-4-31b-it",
+          "prompt_sha256": "de89109805c4e671af52cbb14361090fa8b9a6b844b3ac48c55160d9d10632c9",
+          "retry_at": "2026-12-14T21:24:16.113248+00:00",
+          "seconds": 0.51,
+          "status": "http_503"
         }
       ],
       "cache": {

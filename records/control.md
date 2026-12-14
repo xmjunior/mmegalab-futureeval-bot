@@ -1,12 +1,12 @@
 # Control de competiciones de megalab-mario-bot
 
-Observación UTC: 2026-12-14T08:37:50.230067+00:00. [Ejecución 49245136398](https://github.com/xmjunior/mmegalab-futureeval-bot/actions/runs/49245136398) por `workflow_dispatch`. [Código del control](https://github.com/xmjunior/mmegalab-futureeval-bot/commit/9e3cecf3189ffcc70e3b3f9b6db1137b4a09ac6f).
+Observación UTC: 2026-12-14T20:24:28.521468+00:00. [Ejecución 49384293340](https://github.com/xmjunior/mmegalab-futureeval-bot/actions/runs/49384293340) por `workflow_dispatch`. [Código del control](https://github.com/xmjunior/mmegalab-futureeval-bot/commit/9e3cecf3189ffcc70e3b3f9b6db1137b4a09ac6f).
 
 | Torneo | Participación en la API | Pronósticos aceptados | Oportunidades desde el alta | Puesto | Peer Score | Comentarios privados vinculados |
 |---|---|---:|---:|---:|---:|---:|
-| FutureEval 33121 | Sí | 76 | 79 | 735 | -690.4905433603434 | 3 |
-| MiniBench 33228 | Sí | 15 | 14 | — | — | 15 |
-| MarketPulse 33131 | Sí | 1 | 8 | — | — | 0 |
+| FutureEval 33121 | Sí | 77 | 80 | 737 | -690.4905433603434 | 4 |
+| MiniBench 33228 | Sí | 28 | 28 | — | — | 28 |
+| MarketPulse 33131 | Sí | 1 | 16 | — | — | 0 |
 
 La cobertura compara preguntas aceptadas con ventanas que coincidieron con la vida de la cuenta. Un guion indica que el organizador todavía no asignó ese dato o que la lectura quedó incompleta.
 
