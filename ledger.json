@@ -3107,9 +3107,17 @@
           }
         },
         "blind": {
+          "issued_utc": "2026-12-15T03:43:40.347666+00:00",
           "model": "openai/gpt-oss-120b",
+          "p": 0.32,
           "prompt_sha256": "d8850027b39846a7d46eeb503e52aeb21106495481ad88970aee487977cb1e8e",
-          "status": "leased"
+          "response_sha256": "befb920fb77f3118c0dd96bec173d0120e87050467240d5460c9687c7fb1ca2e",
+          "sha256": "bd08a5f77b50616ed03c44a7b04d7ecc6571fe24da72bc653c0e966ac742230e",
+          "status": "sealed",
+          "tokens": {
+            "completion_tokens": 170,
+            "prompt_tokens": 210
+          }
         }
       },
       "resolution": null
@@ -3121,7 +3129,7 @@
     "issued": 4,
     "model_coverage": {
       "anchored": 4,
-      "blind": 3
+      "blind": 4
     },
     "paired": 2,
     "promotion": false,
