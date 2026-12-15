@@ -3105,6 +3105,11 @@
             "completion_tokens": 86,
             "prompt_tokens": 229
           }
+        },
+        "blind": {
+          "model": "openai/gpt-oss-120b",
+          "prompt_sha256": "d8850027b39846a7d46eeb503e52aeb21106495481ad88970aee487977cb1e8e",
+          "status": "leased"
         }
       },
       "resolution": null
