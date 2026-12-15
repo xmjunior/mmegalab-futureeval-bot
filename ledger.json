@@ -3092,7 +3092,13 @@
         }
       },
       "design_sha256": "b1194a42a61de4878ee4280cbecc16ffe3a55ba6f802b48653083635af9aa2c2",
-      "models": {},
+      "models": {
+        "anchored": {
+          "model": "openai/gpt-oss-120b",
+          "prompt_sha256": "b6b89f7d6febe14001dd15cfb7abfa4d08ac276ecefc4e1daae4fff397b5f568",
+          "status": "leased"
+        }
+      },
       "resolution": null
     }
   },
