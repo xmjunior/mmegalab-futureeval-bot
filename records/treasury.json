@@ -483,7 +483,13 @@
         "question_text": "Will the US Treasury 10-year par yield exceed 5.03% on the first reported observation dated on or after 2026-12-14?",
         "resolution_criteria": "YES if the US Treasury daily BC_10YEAR is strictly above 5.03% on the first available observation dated 2026-12-14 through 2026-12-20, inclusive. Equality resolves NO."
       },
-      "resolution": null,
+      "resolution": {
+        "observed_date": "2026-12-14",
+        "outcome": 0,
+        "raw_sha256": "88b3c06eb93d6a4568ab06f56545669a130290ad2916c1896ec05a9b75c71a7b",
+        "retrieved_at": "2026-12-16T02:58:10.363512+00:00",
+        "value_percent": "4.86"
+      },
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "strategies": {
         "A": {
@@ -715,28 +721,28 @@
   "summary": {
     "arms": {
       "A": {
-        "brier": null,
-        "mean_forecast_minus_event_rate": null,
-        "nats_log_loss": null,
+        "brier": 0.6723999999999999,
+        "mean_forecast_minus_event_rate": 0.82,
+        "nats_log_loss": 1.7147984280919264,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 0
+        "resolved_n": 1
       },
       "B": {
-        "brier": null,
-        "mean_forecast_minus_event_rate": null,
-        "nats_log_loss": null,
+        "brier": 0.4624000000000001,
+        "mean_forecast_minus_event_rate": 0.68,
+        "nats_log_loss": 1.139434283188365,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 0
+        "resolved_n": 1
       },
       "C": {
-        "brier": 0.34980641390897804,
-        "mean_forecast_minus_event_rate": -0.5427350427350428,
-        "nats_log_loss": 0.9359010884507958,
+        "brier": 0.40600427593931865,
+        "mean_forecast_minus_event_rate": -0.12182336182336184,
+        "nats_log_loss": 1.0482559509048264,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 2
+        "resolved_n": 3
       },
       "D": {
         "brier": null,
@@ -755,12 +761,12 @@
         "resolved_n": 0
       },
       "F": {
-        "brier": 0.6049382716049383,
-        "mean_forecast_minus_event_rate": -0.7777777777777778,
-        "nats_log_loss": 1.5040773967762742,
+        "brier": 0.5616691358024691,
+        "mean_forecast_minus_event_rate": -0.02888888888888891,
+        "nats_log_loss": 1.3885215362945806,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 1
+        "resolved_n": 2
       },
       "champion": {
         "brier": null,
@@ -772,14 +778,14 @@
       },
       "coin": {
         "brier": 0.25,
-        "mean_forecast_minus_event_rate": -0.5,
+        "mean_forecast_minus_event_rate": -0.16666666666666666,
         "nats_log_loss": 0.6931471805599453,
         "paired_brier_improvement": null,
         "paired_with_champion_n": 0,
-        "resolved_n": 2
+        "resolved_n": 3
       }
     },
     "cases_issued": 4,
-    "cases_resolved": 2
+    "cases_resolved": 3
   }
 }
