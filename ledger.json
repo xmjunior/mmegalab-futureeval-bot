@@ -2345,7 +2345,18 @@
           }
         }
       },
-      "resolution": null
+      "resolution": {
+        "observed_date": "2026-12-15",
+        "outcome": 0,
+        "recorded_utc": "2026-12-17T00:57:34.359226+00:00",
+        "sha256": "8227b01f10c81060cac43fb74fcb6fcc345c58b09de2cb9d1a127f19c68e178d",
+        "source_sha256": "7e9a97afae896d378443097f652bf7296fa27c4e40e6549d28a846215c6ab82b",
+        "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+        "status": "resolved",
+        "threshold": "0.22",
+        "unit": "percentage_points",
+        "value": "0.17"
+      }
     },
     "2026-12-15": {
       "design": {
@@ -3131,19 +3142,19 @@
       "anchored": 4,
       "blind": 4
     },
-    "paired": 2,
+    "paired": 3,
     "promotion": false,
-    "resolved": 2,
+    "resolved": 3,
     "scores": {
       "anchored": {
-        "brier": 0.13848200000000002,
-        "log_loss": 0.46468798571140535,
-        "mean_probability_minus_outcome": 0.371
+        "brier": 0.1675296666666667,
+        "log_loss": 0.5245776626044413,
+        "mean_probability_minus_outcome": 0.4056666666666667
       },
       "blind": {
-        "brier": 0.14944999999999997,
-        "log_loss": 0.4877550457670631,
-        "mean_probability_minus_outcome": 0.385
+        "brier": 0.20046666666666668,
+        "log_loss": 0.591339262583966,
+        "mean_probability_minus_outcome": 0.44
       },
       "coin": {
         "brier": 0.25,
@@ -3151,9 +3162,9 @@
         "mean_probability_minus_outcome": 0.5
       },
       "reference": {
-        "brier": 0.1625,
-        "log_loss": 0.5143099584240374,
-        "mean_probability_minus_outcome": 0.4
+        "brier": 0.18354166666666666,
+        "log_loss": 0.557658977746196,
+        "mean_probability_minus_outcome": 0.425
       }
     }
   }
