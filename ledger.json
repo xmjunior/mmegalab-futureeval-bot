@@ -3880,9 +3880,17 @@
       "design_sha256": "6c3cc84faa81ba28ce9f4cffe25f4295748e753bb34c19067e9837361a541a15",
       "models": {
         "blind": {
+          "issued_utc": "2026-12-22T01:30:01.946165+00:00",
           "model": "openai/gpt-oss-120b",
+          "p": 0.54,
           "prompt_sha256": "47bbaf194b0185313dabdb66c8cbea8ade904be89ef501719f4bfcc3f76d4db3",
-          "status": "leased"
+          "response_sha256": "7116f5f61b717910b36a6a28cb1137a55e57967fea778bccfcd337f54cf39912",
+          "sha256": "c5e95bc1b50f655d46969c2a84b0b032db2bbb7456ba942b710df4d7376a608f",
+          "status": "sealed",
+          "tokens": {
+            "completion_tokens": 115,
+            "prompt_tokens": 210
+          }
         }
       },
       "resolution": null
@@ -3894,7 +3902,7 @@
     "issued": 5,
     "model_coverage": {
       "anchored": 4,
-      "blind": 4
+      "blind": 5
     },
     "paired": 3,
     "promotion": false,
