@@ -3878,7 +3878,13 @@
         }
       },
       "design_sha256": "6c3cc84faa81ba28ce9f4cffe25f4295748e753bb34c19067e9837361a541a15",
-      "models": {},
+      "models": {
+        "blind": {
+          "model": "openai/gpt-oss-120b",
+          "prompt_sha256": "47bbaf194b0185313dabdb66c8cbea8ade904be89ef501719f4bfcc3f76d4db3",
+          "status": "leased"
+        }
+      },
       "resolution": null
     }
   },
