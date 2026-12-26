@@ -1,5 +1,25 @@
 {
   "seal_sha256": "7234c75e953086d8a47297672b77ebcce51be498ae7ff7f69d463489abcca9e0",
   "status": "waiting",
-  "settled": {}
+  "settled": {
+    "2026-12-17": {
+      "retrieved_at": "2026-12-26T03:25:53.004504+00:00",
+      "response_sha256": "1c9fc6b8e48905ee5fd5a4d1c2c148be0c7c826ca040587dbd1e308d9364a5fa",
+      "official_rates": {
+        "2026-12-16": "2.5",
+        "2026-12-24": "2.75"
+      },
+      "event": 0,
+      "scores": {
+        "two_year_dossier": {
+          "brier": 0.25,
+          "log_loss": 0.6931471805599453
+        },
+        "counterevidence_dossier": {
+          "brier": 0.1296,
+          "log_loss": 0.4462871026284195
+        }
+      }
+    }
+  }
 }
