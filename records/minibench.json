@@ -12,7 +12,7 @@
     },
     "pairs": 0
   },
-  "evaluated_utc": "2026-12-27T08:12:44.237057+00:00",
+  "evaluated_utc": "2026-12-27T14:37:37.104905+00:00",
   "fixed_review": null,
   "protocol_sha256": "7c66f59eb9ad2634ed93322a6d2f4fa9d9817b253d4289fe388989430550730c",
   "rounds": {
@@ -180,16 +180,16 @@
     "33228": {
       "complete": false,
       "coverage": {
-        "all_formats_own_post_registration": 41,
-        "all_formats_post_registration": 41,
-        "all_resolved_solo": 41,
-        "binary_post_registration": 14,
+        "all_formats_own_post_registration": 57,
+        "all_formats_post_registration": 57,
+        "all_resolved_solo": 57,
+        "binary_post_registration": 24,
         "eligible_pairs": 0,
         "non_solo_resolved_posts": 0
       },
       "exclusions": {
-        "nonstandard_resolution": 14,
-        "other_format": 27
+        "nonstandard_resolution": 24,
+        "other_format": 33
       },
       "project": 33228,
       "slug": "minibench",
